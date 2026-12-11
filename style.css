@@ -128,6 +128,7 @@ a {
 }
 
 .feedback-button {
+  width: 100%;
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -173,7 +174,7 @@ a {
 }
 
 .directory-card {
-  aspect-ratio: 1 / 1;
+  min-height: 135px;
   position: relative;
   display: flex;
   flex-direction: column;
