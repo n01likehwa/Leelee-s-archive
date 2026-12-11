@@ -288,14 +288,22 @@ a {
 }
 
 
+
 /* =====================================
    INNER PAGES
 ===================================== */
 
+.container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
 .back-link {
   display: inline-block;
-  margin: 25px 0 35px;
-  color: var(--muted-text);
+  margin: 25px 0 24px;
+  color: var(--muted);
   text-decoration: none;
   font-size: 13px;
   letter-spacing: 1px;
@@ -307,9 +315,9 @@ a {
 }
 
 .page-header {
-  padding: 25px 0 35px;
+  padding: 0 0 22px;
   border-bottom: 1px solid var(--border);
-  margin-bottom: 30px;
+  margin-bottom: 28px;
 }
 
 .page-header h1 {
@@ -317,46 +325,29 @@ a {
   font-size: 30px;
   font-weight: normal;
   color: var(--text);
-  margin: 0 0 12px;
-}
-
-.page-header p {
-  color: var(--muted-text);
-  font-size: 13px;
-  line-height: 1.7;
   margin: 0;
 }
 
 .info-section {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  padding: 25px;
-  margin-bottom: 18px;
-}
-
-.info-section h2 {
-  font-family: Georgia, serif;
-  font-size: 19px;
-  font-weight: normal;
-  color: var(--text);
-  margin: 0 0 14px;
-}
-
-.info-section p {
-  color: var(--muted-text);
-  font-size: 13px;
-  line-height: 1.8;
+  background: none;
+  border: none;
+  padding: 0;
   margin: 0;
 }
 
+.info-section p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 19px;
+}
+
 @media (max-width: 600px) {
+  .container {
+    padding: 0 17px;
+  }
+
   .page-header h1 {
     font-size: 25px;
   }
-
-  .info-section {
-    padding: 20px;
-  }
 }
-
-
