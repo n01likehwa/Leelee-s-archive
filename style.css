@@ -287,3 +287,76 @@ a {
 
 }
 
+
+/* =====================================
+   INNER PAGES
+===================================== */
+
+.back-link {
+  display: inline-block;
+  margin: 25px 0 35px;
+  color: var(--muted-text);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.back-link:hover {
+  color: var(--text);
+}
+
+.page-header {
+  padding: 25px 0 35px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: normal;
+  color: var(--text);
+  margin: 0 0 12px;
+}
+
+.page-header p {
+  color: var(--muted-text);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.info-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 25px;
+  margin-bottom: 18px;
+}
+
+.info-section h2 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: normal;
+  color: var(--text);
+  margin: 0 0 14px;
+}
+
+.info-section p {
+  color: var(--muted-text);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .page-header h1 {
+    font-size: 25px;
+  }
+
+  .info-section {
+    padding: 20px;
+  }
+}
+
+
