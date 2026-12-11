@@ -34,6 +34,29 @@
       font-weight: 400;
       margin: 28px 0 8px;
     }
+
+    .tracked-link-card {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      min-height: 65px;
+      margin: 15px 0 20px;
+      padding: 15px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      text-align: center;
+      transition: background .25s ease, border-color .25s ease;
+    }
+
+    .tracked-link-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--silver-dark);
+    }
   </style>
 </head>
 
@@ -126,7 +149,15 @@
       </table>
 
       <h2>Tracked shipping</h2>
-      <p>Please use the <a href="https://n01likehwa.github.io/tracked-shipping-prices/" target="_blank" rel="noopener noreferrer">link</a> to search for your country.</p>
+      <p>Press the link below to search for your country.</p>
+
+      <a class="tracked-link-card"
+         href="https://n01likehwa.github.io/tracked-shipping-prices/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Tracked Shipping Prices
+      </a>
+
       <p>Last updated: 23/09/2026</p>
 
     </section>
