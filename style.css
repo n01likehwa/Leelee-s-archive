@@ -63,8 +63,9 @@ a {
 }
 
 .banner {
-  width: 100%;
+  width: calc(100% + 56px);
   height: 190px;
+  margin-left: -28px;
   overflow: hidden;
   background: var(--silver);
 }
@@ -238,6 +239,10 @@ a {
   border-color: var(--silver-dark);
 }
 
+.wishlist-link-card {
+  grid-column: 1 / -1;
+}
+
 
 /* =====================================
    WEBSITE CREDIT
@@ -262,6 +267,8 @@ a {
   }
 
   .banner {
+    width: calc(100% + 34px);
+    margin-left: -17px;
     height: 155px;
   }
 
