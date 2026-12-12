@@ -288,7 +288,6 @@ a {
 }
 
 
-
 /* =====================================
    INNER PAGES
 ===================================== */
@@ -298,14 +297,19 @@ a {
   max-width: 760px;
   margin: 0 auto;
   padding: 0 28px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.container * {
+  font-family: "Helvetica Neue", Arial, sans-serif;
 }
 
 .back-link {
   display: inline-block;
   margin: 25px 0 24px;
-  color: var(--muted);
+  color: #686865;
   text-decoration: none;
-  font-size: 13px;
+  font-size: 14px;
   letter-spacing: 1px;
   text-transform: uppercase;
 }
@@ -321,8 +325,7 @@ a {
 }
 
 .page-header h1 {
-  font-family: Georgia, serif;
-  font-size: 30px;
+  font-size: 31px;
   font-weight: normal;
   color: var(--text);
   margin: 0;
@@ -336,8 +339,8 @@ a {
 }
 
 .info-section p {
-  color: var(--muted);
-  font-size: 13px;
+  color: #686865;
+  font-size: 14px;
   line-height: 1.9;
   margin: 0 0 19px;
 }
@@ -348,6 +351,6 @@ a {
   }
 
   .page-header h1 {
-    font-size: 25px;
+    font-size: 26px;
   }
 }
