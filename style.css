@@ -31,7 +31,7 @@ html {
 body {
   background: var(--background);
   color: var(--text);
-  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   min-height: 100vh;
   line-height: 1.6;
 }
@@ -102,7 +102,6 @@ a {
 }
 
 .introduction h1 {
-  font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(25px, 5vw, 34px);
   font-weight: 400;
   letter-spacing: -0.8px;
@@ -194,7 +193,6 @@ a {
 
 .directory-card h2 {
   max-width: 190px;
-  font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(17px, 3vw, 23px);
   font-weight: 400;
   line-height: 1.35;
@@ -298,8 +296,6 @@ a {
   margin: 0 auto;
   padding: 0 28px;
 }
-
-/* SAME FONT AS HOMEPAGE DIRECTORY SQUARES */
 
 .container,
 .container *,
