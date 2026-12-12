@@ -297,11 +297,15 @@ a {
   max-width: 760px;
   margin: 0 auto;
   padding: 0 28px;
-  font-family: "Helvetica Neue", Arial, sans-serif;
 }
 
-.container * {
-  font-family: "Helvetica Neue", Arial, sans-serif;
+/* SAME FONT AS HOMEPAGE DIRECTORY SQUARES */
+
+.container,
+.container *,
+.container *::before,
+.container *::after {
+  font-family: Georgia, "Times New Roman", serif !important;
 }
 
 .back-link {
