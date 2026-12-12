@@ -123,7 +123,7 @@ a {
 
 .feedback-section {
   text-align: center;
-  margin: 35px 0 48px;
+  margin: 30px 0 38px;
 }
 
 .feedback-button {
@@ -165,18 +165,18 @@ a {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
-  margin-bottom: 55px;
+  margin-bottom: 0;
 }
 
 .directory-card {
-  min-height: 90px;
+  min-height: 70px;
   position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 20px;
+  padding: 14px;
   background: var(--surface);
   border: 1px solid var(--border);
   transition:
@@ -206,23 +206,23 @@ a {
 .external-links {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  padding: 28px 0 35px;
-  border-top: 1px solid var(--border);
+  gap: 18px;
+  padding: 0 0 20px;
+  border-top: none;
 }
 
 .external-link-card {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 65px;
-  padding: 12px;
+  min-height: 70px;
+  padding: 14px;
   background: var(--surface);
   border: 1px solid var(--border);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  font-size: clamp(17px, 3vw, 23px);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
   text-align: center;
   transition: background 0.25s ease, border-color 0.25s ease;
 }
@@ -230,6 +230,18 @@ a {
 .external-link-card:hover {
   background: var(--surface-hover);
   border-color: var(--silver-dark);
+}
+
+
+/* =====================================
+   WEBSITE CREDIT
+===================================== */
+
+.website-credit {
+  font-size: 9px;
+  color: var(--muted);
+  text-align: center;
+  padding: 0 0 15px;
 }
 
 
@@ -262,17 +274,17 @@ a {
   }
 
   .feedback-section {
-    margin: 29px 0 38px;
+    margin: 25px 0 32px;
   }
 
   .directory {
     gap: 12px;
-    margin-bottom: 42px;
+    margin-bottom: 0;
   }
 
   .directory-card {
-    min-height: 90px;
-    padding: 13px;
+    min-height: 65px;
+    padding: 10px;
   }
 
   .directory-card h2 {
@@ -280,7 +292,13 @@ a {
   }
 
   .external-links {
-    gap: 10px;
+    gap: 12px;
+  }
+
+  .external-link-card {
+    min-height: 65px;
+    font-size: 17px;
+    padding: 10px;
   }
 
 }
