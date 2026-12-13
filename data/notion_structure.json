@@ -1,0 +1,3528 @@
+{
+  "masterlist_id": "35822f6c4dbf801586a7dcaffaa8d909",
+  "blocks": [
+    {
+      "id": "42d22f6c-4dbf-80ed-a161-eea911c5f96d",
+      "type": "callout",
+      "has_children": true,
+      "text": "Hi! If you’ve ever joined a GO of mine or had any other type of interaction with me I’d appreciate it so much if you wanted to fill out me feedback form! 🤍",
+      "children": [
+        {
+          "id": "42d22f6c-4dbf-80d1-868a-fa01c95f5248",
+          "type": "paragraph",
+          "has_children": false,
+          "text": "🔗 https://forms.fillout.com/t/hisFmdphg1us"
+        }
+      ]
+    },
+    {
+      "id": "3bb22f6c-4dbf-8014-9030-d78e9c82c32a",
+      "type": "child_database",
+      "has_children": false,
+      "database": {
+        "title": "Kaddy",
+        "properties": {
+          "Note": {
+            "id": "Q%5Csm",
+            "name": "Note",
+            "description": null,
+            "type": "rich_text",
+            "rich_text": {}
+          },
+          "Status": {
+            "id": "rxzV",
+            "name": "Status",
+            "description": null,
+            "type": "select",
+            "select": {
+              "options": [
+                {
+                  "id": "b8f2bbcb-0324-4d0d-a384-2370a9c34765",
+                  "name": "Secured ✔️",
+                  "color": "gray",
+                  "description": null
+                },
+                {
+                  "id": "`uFg",
+                  "name": "OTW ✈️",
+                  "color": "orange",
+                  "description": null
+                },
+                {
+                  "id": "sVqm",
+                  "name": "At Kaddy",
+                  "color": "blue",
+                  "description": null
+                },
+                {
+                  "id": "O~c\\",
+                  "name": "On hand 🪽",
+                  "color": "yellow",
+                  "description": null
+                },
+                {
+                  "id": "1a2d42d1-05c3-4113-a47c-b322ea6d11c3",
+                  "name": "Sent 🚛",
+                  "color": "blue",
+                  "description": null
+                },
+                {
+                  "id": "d3aef49f-2e99-4db8-8019-a69e8efdf1e7",
+                  "name": "Being packed",
+                  "color": "green",
+                  "description": null
+                },
+                {
+                  "id": "Jh:L",
+                  "name": "Shipped",
+                  "color": "blue",
+                  "description": null
+                },
+                {
+                  "id": "M\\Tr",
+                  "name": "PRIO claim",
+                  "color": "green",
+                  "description": null
+                }
+              ]
+            }
+          },
+          "GO": {
+            "id": "title",
+            "name": "GO",
+            "description": null,
+            "type": "title",
+            "title": {}
+          }
+        },
+        "entries": [
+          {
+            "id": "41922f6c-4dbf-80b2-a5cb-cbaed33e70cb",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "b8f2bbcb-0324-4d0d-a384-2370a9c34765",
+                  "name": "Secured ✔️",
+                  "color": "gray"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "42622f6c-4dbf-8007-8717-f640732b098e"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/42622f6c4dbf80078717f640732b098e"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3ed22f6c-4dbf-80b0-97d9-f4bf8544bade",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "sVqm",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "c7422f6c-4dbf-824b-80a7-01cc8729772d"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/c7422f6c4dbf824b80a701cc8729772d"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "3f422f6c-4dbf-8004-b7ea-f657778852ce",
+      "type": "child_database",
+      "has_children": false,
+      "database": {
+        "title": "GH6",
+        "properties": {
+          "Note": {
+            "id": "Q%5Csm",
+            "name": "Note",
+            "description": null,
+            "type": "rich_text",
+            "rich_text": {}
+          },
+          "Status": {
+            "id": "rxzV",
+            "name": "Status",
+            "description": null,
+            "type": "select",
+            "select": {
+              "options": [
+                {
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray",
+                  "description": null
+                },
+                {
+                  "id": "LrZx",
+                  "name": "❌Cancelled",
+                  "color": "red",
+                  "description": null
+                },
+                {
+                  "id": "M\\Tr",
+                  "name": "PRIO claim",
+                  "color": "green",
+                  "description": null
+                },
+                {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue",
+                  "description": null
+                },
+                {
+                  "id": "O~c\\",
+                  "name": "OTW ✈️",
+                  "color": "orange",
+                  "description": null
+                },
+                {
+                  "id": "b8f2bbcb-0324-4d0d-a384-2370a9c34765",
+                  "name": "On hand 🌧️",
+                  "color": "yellow",
+                  "description": null
+                },
+                {
+                  "id": "1a2d42d1-05c3-4113-a47c-b322ea6d11c3",
+                  "name": "At proxy",
+                  "color": "pink",
+                  "description": null
+                },
+                {
+                  "id": "d3aef49f-2e99-4db8-8019-a69e8efdf1e7",
+                  "name": "Taking claims",
+                  "color": "pink",
+                  "description": null
+                },
+                {
+                  "id": "Jh:L",
+                  "name": "Collecting initials 💶",
+                  "color": "purple",
+                  "description": null
+                }
+              ]
+            }
+          },
+          "GO": {
+            "id": "title",
+            "name": "GO",
+            "description": null,
+            "type": "title",
+            "title": {}
+          }
+        },
+        "entries": [
+          {
+            "id": "43222f6c-4dbf-80e7-9357-f32d28a1b913",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "e0222f6c-4dbf-82c2-8192-01b0735b6d2d"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/e0222f6c4dbf82c2819201b0735b6d2d"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "43022f6c-4dbf-8086-9979-ff9d390f1f24",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "26622f6c-4dbf-83d3-995d-01e202ef93e6"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/26622f6c4dbf83d3995d01e202ef93e6"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "42c22f6c-4dbf-8025-9c46-df86c488a3d6",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "4de22f6c-4dbf-838b-81c2-817fa911e972"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/4de22f6c4dbf838b81c2817fa911e972"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "41e22f6c-4dbf-80bc-b37a-dcada3dd0530",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "b5a22f6c-4dbf-837b-a40d-01584e7c9ba0"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/b5a22f6c4dbf837ba40d01584e7c9ba0"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "41722f6c-4dbf-800a-9bc5-c6a9bef5dfa6",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "41722f6c-4dbf-80d0-ae55-de14a932fe97"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/41722f6c4dbf80d0ae55de14a932fe97"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-8061-a4d5-f29fdc1becd1",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "e7022f6c-4dbf-82a9-adcc-8152e42a8cc1"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/e7022f6c4dbf82a9adcc8152e42a8cc1"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-80bc-9106-f03d3cb7a329",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "67422f6c-4dbf-823e-8ded-014e21290ae8"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/67422f6c4dbf823e8ded014e21290ae8"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-80fd-be17-e59ef3fac185",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "87722f6c-4dbf-8212-8201-01ca613d9881"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/87722f6c4dbf8212820101ca613d9881"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-80e7-83a3-d1b562609055",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "91822f6c-4dbf-82e4-8e50-81bf76a7e28f"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/91822f6c4dbf82e48e5081bf76a7e28f"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-80de-b79e-c25aaaeda59d",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "9f822f6c-4dbf-82b3-bbf3-81f87518be13"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/9f822f6c4dbf82b3bbf381f87518be13"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-8024-99fc-f07a82d92984",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "29122f6c-4dbf-833b-a6b4-8161468814e2"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/29122f6c4dbf833ba6b48161468814e2"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-8088-af40-e14f9ae5e49a",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "7c122f6c-4dbf-83af-ae81-014fccb068f6"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/7c122f6c4dbf83afae81014fccb068f6"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-8036-a280-e7166c9aacf5",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "b4c22f6c-4dbf-8389-a6af-81e19582dc70"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/b4c22f6c4dbf8389a6af81e19582dc70"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-806f-94b9-ce2cd4851532",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "60c22f6c-4dbf-83b0-85b6-0168d5ead081"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/60c22f6c4dbf83b085b60168d5ead081"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-80c2-b894-f37c1d9053fb",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "1d822f6c-4dbf-8392-8a37-01818b2cf4c7"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/1d822f6c4dbf83928a3701818b2cf4c7"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "40f22f6c-4dbf-80e9-a871-e759a19a355e",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "40b22f6c-4dbf-8012-88a7-d5cf9867ae9b"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/40b22f6c4dbf801288a7d5cf9867ae9b"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3f922f6c-4dbf-80b0-95e4-e3a8555bee94",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3f922f6c-4dbf-80fe-8d60-cad11f7ba1fd"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3f922f6c4dbf80fe8d60cad11f7ba1fd"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3f422f6c-4dbf-804c-aabb-f3a272692d46",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "O~c\\",
+                  "name": "OTW ✈️",
+                  "color": "orange"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3f422f6c-4dbf-8057-970b-eade076a8201"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3f422f6c4dbf8057970beade076a8201"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "38322f6c-4dbf-804e-8ca0-c80c8c6e28ab",
+      "type": "child_database",
+      "has_children": false,
+      "database": {
+        "title": "Ongoing",
+        "properties": {
+          "Note": {
+            "id": "Q%5Csm",
+            "name": "Note",
+            "description": null,
+            "type": "rich_text",
+            "rich_text": {}
+          },
+          "Status": {
+            "id": "rxzV",
+            "name": "Status",
+            "description": null,
+            "type": "select",
+            "select": {
+              "options": [
+                {
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray",
+                  "description": null
+                },
+                {
+                  "id": "M\\Tr",
+                  "name": "PRIO claim",
+                  "color": "green",
+                  "description": null
+                },
+                {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue",
+                  "description": null
+                },
+                {
+                  "id": "O~c\\",
+                  "name": "OTW",
+                  "color": "orange",
+                  "description": null
+                },
+                {
+                  "id": "b8f2bbcb-0324-4d0d-a384-2370a9c34765",
+                  "name": "On hand",
+                  "color": "pink",
+                  "description": null
+                },
+                {
+                  "id": "1a2d42d1-05c3-4113-a47c-b322ea6d11c3",
+                  "name": "Sent 🚛",
+                  "color": "blue",
+                  "description": null
+                },
+                {
+                  "id": "d3aef49f-2e99-4db8-8019-a69e8efdf1e7",
+                  "name": "Taking claims",
+                  "color": "red",
+                  "description": null
+                },
+                {
+                  "id": "Jh:L",
+                  "name": "Collecting initials 💶",
+                  "color": "purple",
+                  "description": null
+                }
+              ]
+            }
+          },
+          "GO": {
+            "id": "title",
+            "name": "GO",
+            "description": null,
+            "type": "title",
+            "title": {}
+          }
+        },
+        "entries": [
+          {
+            "id": "42422f6c-4dbf-802e-8eb4-e09902420628",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "d3aef49f-2e99-4db8-8019-a69e8efdf1e7",
+                  "name": "Taking claims",
+                  "color": "red"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "42422f6c-4dbf-8045-b715-fac021ce75fc"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/42422f6c4dbf8045b715fac021ce75fc"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "42322f6c-4dbf-803a-85f3-f234fb215b89",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "42322f6c-4dbf-801f-a569-d640b1b74e77"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/42322f6c4dbf801fa569d640b1b74e77"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3f422f6c-4dbf-80da-97dc-d582de293a23",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "O~c\\",
+                  "name": "OTW",
+                  "color": "orange"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3f422f6c-4dbf-80d4-b0e2-c06465116a8e"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3f422f6c4dbf80d4b0e2c06465116a8e"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3eb22f6c-4dbf-8057-a3fa-d06119a5645f",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Shipping to Kaddy late November",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Shipping to Kaddy late November",
+                    "href": null
+                  }
+                ]
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "`uFg",
+                  "name": "At Kaddy",
+                  "color": "blue"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3ea22f6c-4dbf-80c0-a571-efa2cc890576"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3ea22f6c4dbf80c0a571efa2cc890576"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3c322f6c-4dbf-8005-b236-f61e20bb373f",
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "O~c\\",
+                  "name": "OTW",
+                  "color": "orange"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3c322f6c-4dbf-80d1-971e-c74379d0ba36"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3c322f6c4dbf80d1971ec74379d0ba36"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "37c22f6c-4dbf-80d0-9733-fc6d7a4d2f85",
+      "type": "child_database",
+      "has_children": false,
+      "database": {
+        "title": "Done",
+        "properties": {
+          "Status": {
+            "id": "rxzV",
+            "name": "Status",
+            "description": null,
+            "type": "select",
+            "select": {
+              "options": [
+                {
+                  "id": "sVqm",
+                  "name": "On hand",
+                  "color": "red",
+                  "description": null
+                },
+                {
+                  "id": "M\\Tr",
+                  "name": "PRIO claim",
+                  "color": "green",
+                  "description": null
+                },
+                {
+                  "id": "`uFg",
+                  "name": "Secured",
+                  "color": "pink",
+                  "description": null
+                },
+                {
+                  "id": "O~c\\",
+                  "name": "Collecting payments",
+                  "color": "purple",
+                  "description": null
+                },
+                {
+                  "id": "b8f2bbcb-0324-4d0d-a384-2370a9c34765",
+                  "name": "Taking claims",
+                  "color": "yellow",
+                  "description": null
+                },
+                {
+                  "id": "1a2d42d1-05c3-4113-a47c-b322ea6d11c3",
+                  "name": "OTW to GOM",
+                  "color": "orange",
+                  "description": null
+                },
+                {
+                  "id": "d3aef49f-2e99-4db8-8019-a69e8efdf1e7",
+                  "name": "Being packed",
+                  "color": "green",
+                  "description": null
+                },
+                {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green",
+                  "description": null
+                }
+              ]
+            }
+          },
+          "GO": {
+            "id": "title",
+            "name": "GO",
+            "description": null,
+            "type": "title",
+            "title": {}
+          },
+          "Note": {
+            "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+            "name": "Note",
+            "description": null,
+            "type": "rich_text",
+            "rich_text": {}
+          }
+        },
+        "entries": [
+          {
+            "id": "41122f6c-4dbf-8047-9307-fd679a45b121",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "41122f6c-4dbf-80c5-9c02-fd28b119f51a"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/41122f6c4dbf80c59c02fd28b119f51a"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3eb22f6c-4dbf-804e-ae15-efda0623baff",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "78c22f6c-4dbf-83cd-84d8-019ae5979cc9"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/78c22f6c4dbf83cd84d8019ae5979cc9"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3e122f6c-4dbf-8026-a067-ebc91997f4ef",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Mighteez Rock The Stage",
+                      "link": {
+                        "url": "https://app.notion.com/p/Mighteez-Rock-The-Stage-3dd22f6c4dbf80e4a50cd9dc0b91a4a5"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Mighteez Rock The Stage",
+                    "href": "https://app.notion.com/p/Mighteez-Rock-The-Stage-3dd22f6c4dbf80e4a50cd9dc0b91a4a5"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3e122f6c-4dbf-80a4-8f2c-dadd6def0119",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Popcorn sleeves #2",
+                      "link": {
+                        "url": "https://app.notion.com/p/Popcorn-sleeves-2-3e022f6c4dbf80b18c8afa15e894638d"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Popcorn sleeves #2",
+                    "href": "https://app.notion.com/p/Popcorn-sleeves-2-3e022f6c4dbf80b18c8afa15e894638d"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3cc22f6c-4dbf-80ce-9678-eaf7e8ea8c3e",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3d222f6c-4dbf-8083-a2a1-e88337d62771"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3d222f6c4dbf8083a2a1e88337d62771"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3be22f6c-4dbf-80be-892c-f5901149591f",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3b722f6c-4dbf-80eb-9f32-eb0edb1c1915"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3b722f6c4dbf80eb9f32eb0edb1c1915"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3be22f6c-4dbf-8035-a301-e0af757a3a58",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3bd22f6c-4dbf-807c-99a6-c32b192c6cfa"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3bd22f6c4dbf807c99a6c32b192c6cfa"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3bb22f6c-4dbf-803e-8a9a-d78dd061abc2",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3e522f6c-4dbf-8032-b48b-f82476e972b5"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3e522f6c4dbf8032b48bf82476e972b5"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3bb22f6c-4dbf-80e3-ac64-ff7eb947fa23",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "3b522f6c-4dbf-80d0-a805-e5cfb46f3178"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/3b522f6c4dbf80d0a805e5cfb46f3178"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3ae22f6c-4dbf-80b7-9ac8-c12f5de6d1f7",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "b3522f6c-4dbf-8387-9005-01887164b4f4"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/b3522f6c4dbf8387900501887164b4f4"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3a922f6c-4dbf-80b0-a162-c145f5b882a4",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Popcorn sleeve GO",
+                      "link": {
+                        "url": "https://app.notion.com/p/Popcorn-sleeve-GO-3a922f6c4dbf809e95a6c2b73fd52642"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Popcorn sleeve GO",
+                    "href": "https://app.notion.com/p/Popcorn-sleeve-GO-3a922f6c4dbf809e95a6c2b73fd52642"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3a922f6c-4dbf-800c-a596-cf40275ee3f5",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "fc622f6c-4dbf-83b3-98ed-817b153c0c43"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Untitled",
+                    "href": "https://app.notion.com/p/fc622f6c4dbf83b398ed817b153c0c43"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3a822f6c-4dbf-80a8-b881-ceacf6bfc39e",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Jump Up Lucky Draws “Cat Agent” ver",
+                      "link": {
+                        "url": "https://app.notion.com/p/Jump-Up-Lucky-Draws-Cat-Agent-ver-3f422f6c4dbf83b5955d81bf9cb6d9ca"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Jump Up Lucky Draws “Cat Agent” ver",
+                    "href": "https://app.notion.com/p/Jump-Up-Lucky-Draws-Cat-Agent-ver-3f422f6c4dbf83b5955d81bf9cb6d9ca"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "39c22f6c-4dbf-8045-a493-e71518cb646b",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Hello82 EGG",
+                      "link": {
+                        "url": "https://app.notion.com/p/Hello82-EGG-36522f6c4dbf83ee991e81cd3fea5234"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Hello82 EGG",
+                    "href": "https://app.notion.com/p/Hello82-EGG-36522f6c4dbf83ee991e81cd3fea5234"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "39222f6c-4dbf-804f-b2bc-d172470cf360",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Soundwave LDs “Kitten & Pingu friends”",
+                      "link": {
+                        "url": "https://app.notion.com/p/Soundwave-LDs-Kitten-Pingu-friends-39222f6c4dbf80b289d1f7e40e3c5845"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Soundwave LDs “Kitten & Pingu friends”",
+                    "href": "https://app.notion.com/p/Soundwave-LDs-Kitten-Pingu-friends-39222f6c4dbf80b289d1f7e40e3c5845"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "38722f6c-4dbf-80b6-9aa8-f6c3dab3bfd5",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "GH5 leftover claims",
+                      "link": {
+                        "url": "https://app.notion.com/p/GH5-leftover-claims-38722f6c4dbf80b6afafde1aab330c81"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "GH5 leftover claims",
+                    "href": "https://app.notion.com/p/GH5-leftover-claims-38722f6c4dbf80b6afafde1aab330c81"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "38622f6c-4dbf-8031-a0a0-dde2f307d374",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "GH5 GOs",
+                      "link": {
+                        "url": "https://app.notion.com/p/GH5-GOs-38622f6c4dbf80769c91e8be08b5a9ee"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "GH5 GOs",
+                    "href": "https://app.notion.com/p/GH5-GOs-38622f6c4dbf80769c91e8be08b5a9ee"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "38522f6c-4dbf-8028-b61c-ec63b0ee1efe",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Set from @naisho_no_tanoshimi",
+                      "link": {
+                        "url": "https://app.notion.com/p/Set-from-naisho_no_tanoshimi-38522f6c4dbf80168fbac9a0322823c3"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Set from @naisho_no_tanoshimi",
+                    "href": "https://app.notion.com/p/Set-from-naisho_no_tanoshimi-38522f6c4dbf80168fbac9a0322823c3"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "38522f6c-4dbf-8049-a232-e2f9279bff3c",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "GH5 leftover digipacks",
+                      "link": {
+                        "url": "https://app.notion.com/p/GH5-leftover-digipacks-38522f6c4dbf8015a007d4666b10379c"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "GH5 leftover digipacks",
+                    "href": "https://app.notion.com/p/GH5-leftover-digipacks-38522f6c4dbf8015a007d4666b10379c"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "38522f6c-4dbf-80b4-936c-f884acca82b8",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Soundwave Pop-UP Merch",
+                      "link": {
+                        "url": "https://app.notion.com/p/Soundwave-Pop-UP-Merch-38522f6c4dbf807a8528c42860102d64"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Soundwave Pop-UP Merch",
+                    "href": "https://app.notion.com/p/Soundwave-Pop-UP-Merch-38522f6c4dbf807a8528c42860102d64"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "3f022f6c-4dbf-82d8-9007-0150f3a26d40",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "AppMu 2.0 War of roses",
+                      "link": {
+                        "url": "https://app.notion.com/p/AppMu-2-0-War-of-roses-38322f6c4dbf807db433e881281fed8a"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "AppMu 2.0 War of roses",
+                    "href": "https://app.notion.com/p/AppMu-2-0-War-of-roses-38322f6c4dbf807db433e881281fed8a"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "53422f6c-4dbf-8364-b827-81ceee865652",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Soundwave 2.0 “Cutest ATEEZ I Know”",
+                      "link": {
+                        "url": "https://app.notion.com/p/Soundwave-2-0-Cutest-ATEEZ-I-Know-38322f6c4dbf801e9649dafd1efd4346"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Soundwave 2.0 “Cutest ATEEZ I Know”",
+                    "href": "https://app.notion.com/p/Soundwave-2-0-Cutest-ATEEZ-I-Know-38322f6c4dbf801e9649dafd1efd4346"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "01f22f6c-4dbf-83e8-9980-816075b997a7",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "TOKTOQ “Bouquet” ",
+                      "link": {
+                        "url": "https://app.notion.com/p/TOKTOQ-Bouquet-38322f6c4dbf80b480d8c7b05dabfb05"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "TOKTOQ “Bouquet” ",
+                    "href": "https://app.notion.com/p/TOKTOQ-Bouquet-38322f6c4dbf80b480d8c7b05dabfb05"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "38122f6c-4dbf-802f-8b4a-d2b2b62d3627",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "MIGHTEEZ Berry Breezy Fairy",
+                      "link": {
+                        "url": "https://app.notion.com/p/MIGHTEEZ-Berry-Breezy-Fairy-38122f6c4dbf8010a639e6fada0c426a"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "MIGHTEEZ Berry Breezy Fairy",
+                    "href": "https://app.notion.com/p/MIGHTEEZ-Berry-Breezy-Fairy-38122f6c4dbf8010a639e6fada0c426a"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "37c22f6c-4dbf-809c-931c-e3cb75b6e10e",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Neokyo #1",
+                      "link": {
+                        "url": "https://app.notion.com/p/Neokyo-1-37c22f6c4dbf801f986aec25fe679aa4"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Neokyo #1",
+                    "href": "https://app.notion.com/p/Neokyo-1-37c22f6c4dbf801f986aec25fe679aa4"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "d9822f6c-4dbf-831b-9981-010c30d50e40",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "GH4 broadcast set ",
+                      "link": {
+                        "url": "https://app.notion.com/p/GH4-broadcast-set-35c22f6c4dbf808c86b6d4ffebe7dd67"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "GH4 broadcast set ",
+                    "href": "https://app.notion.com/p/GH4-broadcast-set-35c22f6c4dbf808c86b6d4ffebe7dd67"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "be122f6c-4dbf-82f8-9b19-81a8416ec4f6",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Pocamarket GO",
+                      "link": {
+                        "url": "https://app.notion.com/p/Pocamarket-GO-36622f6c4dbf80f5a951e74e274822ae"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Pocamarket GO",
+                    "href": "https://app.notion.com/p/Pocamarket-GO-36622f6c4dbf80f5a951e74e274822ae"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "75a22f6c-4dbf-82d0-8473-81efe9d29a81",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Beatroad PJ set",
+                      "link": {
+                        "url": "/p/37522f6c4dbf806c95adcd69c752c4a9"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Beatroad PJ set",
+                    "href": "/p/37522f6c4dbf806c95adcd69c752c4a9"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "36c22f6c-4dbf-8093-94b2-d96f0597518c",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Fromm Store Monkey",
+                      "link": {
+                        "url": "/p/36c22f6c4dbf80a79c88eb6b33ba8e03"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Fromm Store Monkey",
+                    "href": "/p/36c22f6c4dbf80a79c88eb6b33ba8e03"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "36c22f6c-4dbf-805e-977c-caa7d0b45a95",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Makestar FS exclusive",
+                      "link": {
+                        "url": "/p/36c22f6c4dbf80f0a763e98170a05242"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Makestar FS exclusive",
+                    "href": "/p/36c22f6c4dbf80f0a763e98170a05242"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "36c22f6c-4dbf-8003-861d-f3c0112143c3",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "AppMu Bandaid",
+                      "link": {
+                        "url": "/p/36c22f6c4dbf8097b2c2c94c8abe09a2"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "AppMu Bandaid",
+                    "href": "/p/36c22f6c4dbf8097b2c2c94c8abe09a2"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          },
+          {
+            "id": "36922f6c-4dbf-80fa-9241-e72931851ed3",
+            "properties": {
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Sent",
+                  "color": "green"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Fluffyteez ",
+                      "link": {
+                        "url": "/p/36922f6c4dbf80669d71ca1821297505"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Fluffyteez ",
+                    "href": "/p/36922f6c4dbf80669d71ca1821297505"
+                  }
+                ]
+              },
+              "Note": {
+                "id": "e11d6989-912f-4a1d-bb78-57b95209940c",
+                "type": "rich_text",
+                "rich_text": []
+              }
+            },
+            "content": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "38622f6c-4dbf-80c3-88fb-d6d8b09a85fd",
+      "type": "paragraph",
+      "has_children": false,
+      "text": ""
+    }
+  ]
+}
