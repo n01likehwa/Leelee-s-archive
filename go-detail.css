@@ -1,0 +1,110 @@
+
+.go-detail-status,
+.go-detail-note {
+  margin: 0 0 12px;
+  color: #686865;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.go-detail-status {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.go-detail-content {
+  padding-bottom: 45px;
+}
+
+.go-content-heading {
+  margin: 24px 0 12px;
+  font-size: 21px;
+  font-weight: 400;
+}
+
+.go-content-subheading {
+  margin: 20px 0 10px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.go-content-small-heading {
+  margin: 17px 0 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.go-content-paragraph,
+.go-content-list-item {
+  margin: 0 0 10px;
+  color: #454542;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.go-content-spacer {
+  height: 9px;
+}
+
+.go-divider {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 18px 0;
+}
+
+.go-content-quote,
+.go-content-callout {
+  margin: 13px 0;
+  padding: 13px 15px;
+  background: var(--surface);
+  border-left: 2px solid var(--silver-dark);
+  color: #555550;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.go-nested-page {
+  margin: 18px 0;
+}
+
+.go-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0 20px;
+  border: 1px solid var(--border);
+  background: var(--white);
+}
+
+.go-joiner-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.go-joiner-table th,
+.go-joiner-table td {
+  padding: 9px 11px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.go-joiner-table th {
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.go-joiner-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.go-detail-muted {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}

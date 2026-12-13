@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f1f0ed">
+  <meta name="description" content="Leelee's ATEEZ group order masterlist.">
+  <title>Masterlist | Leelee's Archive</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="masterlist.css">
+  <script src="masterlist.js" defer></script>
+</head>
+<body>
+  <main class="container masterlist-page">
+    <a href="../index.html" class="back-link">← Back to homepage</a>
+
+    <header class="page-header">
+      <h1>Masterlist</h1>
+      <p>Leelee's ATEEZ group orders</p>
+    </header>
+
+    <nav class="masterlist-tabs" aria-label="Masterlist categories">
+      <button class="category-tab is-active" type="button" data-category="GH6" aria-pressed="true">GH6</button>
+      <button class="category-tab" type="button" data-category="Ongoing" aria-pressed="false">Misc ongoing</button>
+      <button class="category-tab" type="button" data-category="Kaddy" aria-pressed="false">Kaddy batches</button>
+      <button class="category-tab" type="button" data-category="Done" aria-pressed="false">Finished</button>
+    </nav>
+
+    <label class="search-label" for="masterlist-search">Search masterlist</label>
+    <input
+      id="masterlist-search"
+      class="masterlist-search"
+      type="search"
+      placeholder="Search GOs, usernames, claims or notes..."
+      autocomplete="off"
+    >
+    <p class="search-hint">Search checks all categories, including usernames and content inside each GO.</p>
+
+    <div class="masterlist-summary" id="masterlist-summary" aria-live="polite"></div>
+    <section class="go-card-list" id="go-card-list" aria-live="polite">
+      <p class="masterlist-loading">Loading masterlist…</p>
+    </section>
+  </main>
+</body>
+</html>
