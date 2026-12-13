@@ -102,19 +102,6 @@ def get_page_title(page):
     return ""
 
 
-def get_go_page_id(entry):
-    go_property = entry.get("properties", {}).get("GO", {})
-    
-    for item in go_property.get("title", []):
-        if item.get("type") == "mention":
-            mention = item.get("mention", {})
-
-            if mention.get("type") == "page":
-                return mention.get("page", {}).get("id")
-
-    return None
-
-
 def inspect_page(page_id):
     return [
         inspect_block(block)
@@ -126,26 +113,18 @@ def inspect_database(database_id):
     database = notion_get(f"databases/{database_id}")
     entries = query_database(database_id)
 
-    inspected_entries = []
-
-    for entry in entries:
-        go_page_id = get_go_page_id(entry)
-        content_page_id = go_page_id or entry["id"]
-
-        go_page = notion_get(f"pages/{content_page_id}")
-
-        inspected_entries.append({
-            "id": entry["id"],
-            "go_page_id": go_page_id,
-            "title": get_page_title(go_page),
-            "properties": entry.get("properties", {}),
-            "content": inspect_page(content_page_id),
-        })
-
     return {
         "title": plain_text(database.get("title", [])),
         "properties": database.get("properties", {}),
-        "entries": inspected_entries,
+        "entries": [
+            {
+                "id": entry["id"],
+                "title": get_page_title(entry),
+                "properties": entry.get("properties", {}),
+                "content": inspect_page(entry["id"]),
+            }
+            for entry in entries
+        ],
     }
 
 
@@ -163,7 +142,9 @@ def inspect_block(block):
         result["text"] = plain_text(content["rich_text"])
 
     if block_type in ("heading_1", "heading_2", "heading_3"):
-        result["text"] = plain_text(content.get("rich_text", []))
+        result["text"] = plain_text(
+            content.get("rich_text", [])
+        )
 
     if block_type == "child_page":
         result["title"] = content.get("title", "")
@@ -182,7 +163,7 @@ def inspect_block(block):
 
 
 print("Connecting to Notion...")
-print("Reading Masterlist and linked GO pages...")
+print("Reading Masterlist...")
 
 structure = {
     "masterlist_id": MASTERLIST_ID,
@@ -197,5 +178,5 @@ output.write_text(
     encoding="utf-8",
 )
 
-print("Masterlist and linked GO pages inspected!")
+print("Masterlist inspection completed!")
 print(f"Saved to {output}")
