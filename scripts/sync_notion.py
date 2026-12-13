@@ -1,6 +1,6 @@
-
 import os
 import json
+import time
 import requests
 from pathlib import Path
 
@@ -13,77 +13,155 @@ HEADERS = {
     "Content-Type": "application/json",
 }
 
+# Notion's public API is rate-limited. Space out requests and retry 429s.
+MIN_REQUEST_INTERVAL = 0.4
+MAX_RETRIES = 6
+_last_request_time = 0.0
+
+# Caches prevent repeated requests for the same pages and databases.
+GET_CACHE = {}
+ALL_RESULTS_CACHE = {}
+PAGE_CONTENT_CACHE = {}
+DATABASE_CACHE = {}
+DATABASE_QUERY_CACHE = {}
+
+
+def request_notion(method, endpoint, params=None, body=None):
+    global _last_request_time
+
+    url = f"https://api.notion.com/v1/{endpoint}"
+
+    for attempt in range(MAX_RETRIES + 1):
+        elapsed = time.monotonic() - _last_request_time
+        if elapsed < MIN_REQUEST_INTERVAL:
+            time.sleep(MIN_REQUEST_INTERVAL - elapsed)
+
+        response = requests.request(
+            method,
+            url,
+            headers=HEADERS,
+            params=params,
+            json=body if method == "POST" else None,
+            timeout=60,
+        )
+        _last_request_time = time.monotonic()
+
+        if response.status_code == 429:
+            retry_after = None
+
+            try:
+                error_data = response.json()
+                retry_after = (
+                    error_data.get("additional_data", {}).get("retry_after")
+                )
+            except ValueError:
+                pass
+
+            if retry_after is None:
+                retry_after = response.headers.get("Retry-After", "5")
+
+            try:
+                wait_seconds = max(float(retry_after), 1.0)
+            except (TypeError, ValueError):
+                wait_seconds = 5.0
+
+            if attempt >= MAX_RETRIES:
+                raise RuntimeError(
+                    "Notion kept rate-limiting the request after "
+                    f"{MAX_RETRIES} retries: {response.text}"
+                )
+
+            print(
+                f"Notion rate limit reached. Waiting {wait_seconds:g} "
+                f"seconds before retrying ({attempt + 1}/{MAX_RETRIES})..."
+            )
+            time.sleep(wait_seconds)
+            continue
+
+        if response.status_code in (500, 502, 503, 504):
+            if attempt >= MAX_RETRIES:
+                raise RuntimeError(
+                    f"Notion API error {response.status_code}: {response.text}"
+                )
+
+            wait_seconds = min(2 ** attempt, 30)
+            print(
+                f"Notion server error {response.status_code}. "
+                f"Retrying in {wait_seconds} seconds..."
+            )
+            time.sleep(wait_seconds)
+            continue
+
+        if not response.ok:
+            raise RuntimeError(
+                f"Notion API error {response.status_code}: {response.text}"
+            )
+
+        return response.json()
+
+    raise RuntimeError("Notion request failed after all retries.")
+
 
 def notion_get(endpoint, params=None):
-    response = requests.get(
-        f"https://api.notion.com/v1/{endpoint}",
-        headers=HEADERS,
-        params=params,
-        timeout=30,
-    )
+    cache_key = (endpoint, json.dumps(params or {}, sort_keys=True))
 
-    if not response.ok:
-        raise RuntimeError(
-            f"Notion API error {response.status_code}: {response.text}"
-        )
+    if endpoint.startswith(("pages/", "databases/")):
+        if cache_key in GET_CACHE:
+            return GET_CACHE[cache_key]
 
-    return response.json()
+    data = request_notion("GET", endpoint, params=params)
+
+    if endpoint.startswith(("pages/", "databases/")):
+        GET_CACHE[cache_key] = data
+
+    return data
 
 
 def notion_post(endpoint, body=None):
-    response = requests.post(
-        f"https://api.notion.com/v1/{endpoint}",
-        headers=HEADERS,
-        json=body or {},
-        timeout=30,
-    )
-
-    if not response.ok:
-        raise RuntimeError(
-            f"Notion API error {response.status_code}: {response.text}"
-        )
-
-    return response.json()
+    return request_notion("POST", endpoint, body=body or {})
 
 
 def get_all(endpoint, params=None):
+    cache_key = (endpoint, json.dumps(params or {}, sort_keys=True))
+    if cache_key in ALL_RESULTS_CACHE:
+        return ALL_RESULTS_CACHE[cache_key]
+
     results = []
-    params = dict(params or {})
-    params["page_size"] = 100
+    request_params = dict(params or {})
+    request_params["page_size"] = 100
 
     while True:
-        data = notion_get(endpoint, params)
+        data = notion_get(endpoint, request_params)
         results.extend(data.get("results", []))
 
         cursor = data.get("next_cursor")
-
         if not cursor:
             break
 
-        params["start_cursor"] = cursor
+        request_params["start_cursor"] = cursor
 
+    ALL_RESULTS_CACHE[cache_key] = results
     return results
 
 
 def query_database(database_id):
+    if database_id in DATABASE_QUERY_CACHE:
+        return DATABASE_QUERY_CACHE[database_id]
+
     results = []
     body = {"page_size": 100}
 
     while True:
-        data = notion_post(
-            f"databases/{database_id}/query",
-            body,
-        )
-
+        data = notion_post(f"databases/{database_id}/query", body)
         results.extend(data.get("results", []))
 
         cursor = data.get("next_cursor")
-
         if not cursor:
             break
 
         body["start_cursor"] = cursor
 
+    DATABASE_QUERY_CACHE[database_id] = results
     return results
 
 
@@ -98,7 +176,6 @@ def get_page_title(page):
     for prop in page.get("properties", {}).values():
         if prop.get("type") == "title":
             return plain_text(prop.get("title", []))
-
     return ""
 
 
@@ -108,7 +185,6 @@ def get_go_page_id(entry):
     for item in go_property.get("title", []):
         if item.get("type") == "mention":
             mention = item.get("mention", {})
-
             if mention.get("type") == "page":
                 return mention.get("page", {}).get("id")
 
@@ -116,13 +192,22 @@ def get_go_page_id(entry):
 
 
 def inspect_page(page_id):
-    return [
+    if page_id in PAGE_CONTENT_CACHE:
+        return PAGE_CONTENT_CACHE[page_id]
+
+    content = [
         inspect_block(block)
         for block in get_all(f"blocks/{page_id}/children")
     ]
 
+    PAGE_CONTENT_CACHE[page_id] = content
+    return content
+
 
 def inspect_database(database_id):
+    if database_id in DATABASE_CACHE:
+        return DATABASE_CACHE[database_id]
+
     database = notion_get(f"databases/{database_id}")
     entries = query_database(database_id)
 
@@ -140,15 +225,12 @@ def inspect_database(database_id):
 
             try:
                 go_page = notion_get(f"pages/{go_page_id}")
-
                 title = (
                     get_page_title(go_page)
                     or fallback_title
                     or "Untitled"
                 )
-
                 content = inspect_page(go_page_id)
-
                 accessible = True
 
             except RuntimeError as error:
@@ -176,11 +258,14 @@ def inspect_database(database_id):
         status = "accessible" if accessible else "not shared"
         print(f"  {title}: {status}")
 
-    return {
+    result = {
         "title": plain_text(database.get("title", [])),
         "properties": database.get("properties", {}),
         "entries": inspected_entries,
     }
+
+    DATABASE_CACHE[database_id] = result
+    return result
 
 
 def inspect_block(block):
@@ -196,14 +281,8 @@ def inspect_block(block):
     if "rich_text" in content:
         result["text"] = plain_text(content["rich_text"])
 
-    if block_type in (
-        "heading_1",
-        "heading_2",
-        "heading_3",
-    ):
-        result["text"] = plain_text(
-            content.get("rich_text", [])
-        )
+    if block_type in ("heading_1", "heading_2", "heading_3"):
+        result["text"] = plain_text(content.get("rich_text", []))
 
     if block_type == "child_page":
         result["title"] = content.get("title", "")
