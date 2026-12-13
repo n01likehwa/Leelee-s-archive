@@ -13,97 +13,127 @@ HEADERS = {
     "Content-Type": "application/json",
 }
 
-def get_blocks(block_id):
+def notion_get(endpoint, params=None):
+    response = requests.get(
+        f"https://api.notion.com/v1/{endpoint}",
+        headers=HEADERS,
+        params=params,
+        timeout=30,
+    )
+    if not response.ok:
+        raise RuntimeError(
+            f"Notion API error {response.status_code}: {response.text}"
+        )
+    return response.json()
+
+
+def get_all(endpoint, params=None):
     results = []
-    next_cursor = None
+    params = dict(params or {})
+    params["page_size"] = 100
 
     while True:
-        params = {"page_size": 100}
-        if next_cursor:
-            params["start_cursor"] = next_cursor
-
-        response = requests.get(
-            f"https://api.notion.com/v1/blocks/{block_id}/children",
-            headers=HEADERS,
-            params=params,
-            timeout=30,
-        )
-        response.raise_for_status()
-        data = response.json()
-
+        data = notion_get(endpoint, params)
         results.extend(data.get("results", []))
-        next_cursor = data.get("next_cursor")
 
-        if not next_cursor:
+        cursor = data.get("next_cursor")
+        if not cursor:
             break
+
+        params["start_cursor"] = cursor
 
     return results
 
-def get_database(database_id):
-    response = requests.get(
-        f"https://api.notion.com/v1/databases/{database_id}",
-        headers=HEADERS,
-        timeout=30,
+
+def plain_text(rich_text):
+    return "".join(
+        item.get("plain_text", "")
+        for item in rich_text or []
     )
-    response.raise_for_status()
-    return response.json()
+
+
+def inspect_page(page_id):
+    return [
+        inspect_block(block)
+        for block in get_all(f"blocks/{page_id}/children")
+    ]
+
+
+def inspect_database(database_id):
+    database = notion_get(f"databases/{database_id}")
+
+    entries = get_all(
+        f"databases/{database_id}/query",
+        {"page_size": 100},
+    )
+
+    return {
+        "title": plain_text(database.get("title", [])),
+        "properties": database.get("properties", {}),
+        "entries": [
+            {
+                "id": entry["id"],
+                "properties": entry.get("properties", {}),
+                "content": inspect_page(entry["id"]),
+            }
+            for entry in entries
+        ],
+    }
+
 
 def inspect_block(block):
     block_type = block.get("type")
     content = block.get(block_type, {})
 
-    item = {
+    result = {
         "id": block.get("id"),
         "type": block_type,
         "has_children": block.get("has_children", False),
     }
 
-    if "title" in content:
-        item["title"] = content["title"]
-
     if "rich_text" in content:
-        item["text"] = "".join(
-            part.get("plain_text", "")
-            for part in content["rich_text"]
-        )
+        result["text"] = plain_text(content["rich_text"])
+
+    if block_type == "heading_1":
+        result["text"] = plain_text(content.get("rich_text", []))
+
+    if block_type == "heading_2":
+        result["text"] = plain_text(content.get("rich_text", []))
+
+    if block_type == "heading_3":
+        result["text"] = plain_text(content.get("rich_text", []))
 
     if block_type == "child_page":
-        item["title"] = content.get("title", "")
+        result["title"] = content.get("title", "")
+        result["children"] = inspect_page(block["id"])
 
     if block_type == "child_database":
-        database = get_database(block["id"])
-        item["database"] = {
-            "id": database.get("id"),
-            "title": "".join(
-                part.get("plain_text", "")
-                for part in database.get("title", [])
-            ),
-            "properties": database.get("properties", {}),
-        }
+        result["database"] = inspect_database(block["id"])
 
-    if block_type == "child_page":
-        item["children"] = [
-            inspect_block(child)
-            for child in get_blocks(block["id"])
-        ]
+    if block.get("has_children") and block_type not in (
+        "child_page",
+        "child_database",
+    ):
+        result["children"] = inspect_page(block["id"])
 
-    return item
+    return result
 
-print("Reading Notion Masterlist...")
+
+print("Connecting to Notion...")
+print("Reading Masterlist...")
 
 structure = {
     "masterlist_id": MASTERLIST_ID,
-    "blocks": [
-        inspect_block(block)
-        for block in get_blocks(MASTERLIST_ID)
-    ],
+    "blocks": inspect_page(MASTERLIST_ID),
 }
 
 output = Path("data/notion_structure.json")
 output.parent.mkdir(parents=True, exist_ok=True)
+
 output.write_text(
     json.dumps(structure, indent=2, ensure_ascii=False),
     encoding="utf-8",
 )
 
-print(f"Inspection saved to {output}")
+print("Masterlist inspection completed!")
+print(f"Saved to {output}")
