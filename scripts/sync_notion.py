@@ -102,6 +102,19 @@ def get_page_title(page):
     return ""
 
 
+def get_go_page_id(entry):
+    go_property = entry.get("properties", {}).get("GO", {})
+
+    for item in go_property.get("title", []):
+        if item.get("type") == "mention":
+            mention = item.get("mention", {})
+
+            if mention.get("type") == "page":
+                return mention.get("page", {}).get("id")
+
+    return None
+
+
 def inspect_page(page_id):
     return [
         inspect_block(block)
@@ -113,18 +126,60 @@ def inspect_database(database_id):
     database = notion_get(f"databases/{database_id}")
     entries = query_database(database_id)
 
+    inspected_entries = []
+
+    for entry in entries:
+        go_page_id = get_go_page_id(entry)
+
+        if go_page_id:
+            fallback_title = plain_text(
+                entry.get("properties", {})
+                .get("GO", {})
+                .get("title", [])
+            )
+
+            try:
+                go_page = notion_get(f"pages/{go_page_id}")
+
+                title = (
+                    get_page_title(go_page)
+                    or fallback_title
+                    or "Untitled"
+                )
+
+                content = inspect_page(go_page_id)
+
+                accessible = True
+
+            except RuntimeError as error:
+                if "404" not in str(error):
+                    raise
+
+                title = fallback_title or "Untitled"
+                content = []
+                accessible = False
+
+        else:
+            title = get_page_title(entry) or "Untitled"
+            content = inspect_page(entry["id"])
+            accessible = True
+
+        inspected_entries.append({
+            "id": entry["id"],
+            "go_page_id": go_page_id,
+            "title": title,
+            "accessible": accessible,
+            "properties": entry.get("properties", {}),
+            "content": content,
+        })
+
+        status = "accessible" if accessible else "not shared"
+        print(f"  {title}: {status}")
+
     return {
         "title": plain_text(database.get("title", [])),
         "properties": database.get("properties", {}),
-        "entries": [
-            {
-                "id": entry["id"],
-                "title": get_page_title(entry),
-                "properties": entry.get("properties", {}),
-                "content": inspect_page(entry["id"]),
-            }
-            for entry in entries
-        ],
+        "entries": inspected_entries,
     }
 
 
@@ -141,7 +196,11 @@ def inspect_block(block):
     if "rich_text" in content:
         result["text"] = plain_text(content["rich_text"])
 
-    if block_type in ("heading_1", "heading_2", "heading_3"):
+    if block_type in (
+        "heading_1",
+        "heading_2",
+        "heading_3",
+    ):
         result["text"] = plain_text(
             content.get("rich_text", [])
         )
@@ -163,7 +222,7 @@ def inspect_block(block):
 
 
 print("Connecting to Notion...")
-print("Reading Masterlist...")
+print("Reading Masterlist and linked GO pages...")
 
 structure = {
     "masterlist_id": MASTERLIST_ID,
