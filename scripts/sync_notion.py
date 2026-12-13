@@ -13,6 +13,7 @@ HEADERS = {
     "Content-Type": "application/json",
 }
 
+
 def notion_get(endpoint, params=None):
     response = requests.get(
         f"https://api.notion.com/v1/{endpoint}",
@@ -20,10 +21,28 @@ def notion_get(endpoint, params=None):
         params=params,
         timeout=30,
     )
+
     if not response.ok:
         raise RuntimeError(
             f"Notion API error {response.status_code}: {response.text}"
         )
+
+    return response.json()
+
+
+def notion_post(endpoint, body=None):
+    response = requests.post(
+        f"https://api.notion.com/v1/{endpoint}",
+        headers=HEADERS,
+        json=body or {},
+        timeout=30,
+    )
+
+    if not response.ok:
+        raise RuntimeError(
+            f"Notion API error {response.status_code}: {response.text}"
+        )
+
     return response.json()
 
 
@@ -37,10 +56,33 @@ def get_all(endpoint, params=None):
         results.extend(data.get("results", []))
 
         cursor = data.get("next_cursor")
+
         if not cursor:
             break
 
         params["start_cursor"] = cursor
+
+    return results
+
+
+def query_database(database_id):
+    results = []
+    body = {"page_size": 100}
+
+    while True:
+        data = notion_post(
+            f"databases/{database_id}/query",
+            body,
+        )
+
+        results.extend(data.get("results", []))
+
+        cursor = data.get("next_cursor")
+
+        if not cursor:
+            break
+
+        body["start_cursor"] = cursor
 
     return results
 
@@ -62,10 +104,7 @@ def inspect_page(page_id):
 def inspect_database(database_id):
     database = notion_get(f"databases/{database_id}")
 
-    entries = get_all(
-        f"databases/{database_id}/query",
-        {"page_size": 100},
-    )
+    entries = query_database(database_id)
 
     return {
         "title": plain_text(database.get("title", [])),
@@ -94,13 +133,7 @@ def inspect_block(block):
     if "rich_text" in content:
         result["text"] = plain_text(content["rich_text"])
 
-    if block_type == "heading_1":
-        result["text"] = plain_text(content.get("rich_text", []))
-
-    if block_type == "heading_2":
-        result["text"] = plain_text(content.get("rich_text", []))
-
-    if block_type == "heading_3":
+    if block_type in ("heading_1", "heading_2", "heading_3"):
         result["text"] = plain_text(content.get("rich_text", []))
 
     if block_type == "child_page":
