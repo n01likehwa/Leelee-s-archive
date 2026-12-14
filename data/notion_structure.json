@@ -9843,9 +9843,9 @@
                 "id": "rxzV",
                 "type": "select",
                 "select": {
-                  "id": "Jh:L",
-                  "name": "Collecting initials",
-                  "color": "purple"
+                  "id": "sVqm",
+                  "name": "Secured ✔️",
+                  "color": "gray"
                 }
               },
               "GO": {
@@ -10136,7 +10136,11 @@
                         "Paid?": {
                           "id": "_%3Bdj",
                           "type": "select",
-                          "select": null
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
                         },
                         "Joiner": {
                           "id": "title",
@@ -10201,7 +10205,11 @@
                         "Paid?": {
                           "id": "_%3Bdj",
                           "type": "select",
-                          "select": null
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
                         },
                         "Joiner": {
                           "id": "title",
@@ -10588,13 +10596,7 @@
                 "id": "43222f6c-4dbf-8010-8da0-ddaea14c96ee",
                 "type": "paragraph",
                 "has_children": false,
-                "text": "🍄☑️☑️☑️☑️[☑️☑️☑️] | Hongjoong\n🥹☑️☑️☑️☑️[☑️☑️☑️] | Seonghwa\n🩶🌝🐻‍❄️💕☑️[☑️☑️☑️] | Yunho\n🫂🤍🫐🥹⏳[☑️☑️☑️] | Yeosang\n💙🫂☑️☑️☑️[☑️☑️☑️] | San\n🌝⏳☑️☑️☑️[☑️☑️☑️] | Mingi\n🍊🫐☑️☑️☑️[☑️☑️☑️] | Wooyoung\n☑️☑️☑️☑️☑️[☑️☑️☑️] | Jongho"
-              },
-              {
-                "id": "43222f6c-4dbf-8055-8ccb-fd48be511c87",
-                "type": "paragraph",
-                "has_children": false,
-                "text": "[⏳ on hold for @fixonsnova]"
+                "text": "🍄☑️☑️☑️☑️[☑️☑️☑️] | Hongjoong\n🥹☑️☑️☑️☑️[☑️☑️☑️] | Seonghwa\n🩶🌝🐻‍❄️💕☑️[☑️☑️☑️] | Yunho\n🫂🤍🫐🥹🍂[☑️☑️☑️] | Yeosang\n💙🫂☑️☑️☑️[☑️☑️☑️] | San\n🌝🍂☑️☑️☑️[☑️☑️☑️] | Mingi\n🍊🫐☑️☑️☑️[☑️☑️☑️] | Wooyoung\n☑️☑️☑️☑️☑️[☑️☑️☑️] | Jongho"
               },
               {
                 "id": "a4a22f6c-4dbf-82f5-9171-01a4ad764a98",
@@ -11207,7 +11209,7 @@
                         "Initials": {
                           "id": "A%3FYa",
                           "type": "number",
-                          "number": 10.4
+                          "number": 17
                         },
                         "Claims": {
                           "id": "LeU%60",
@@ -11216,7 +11218,7 @@
                             {
                               "type": "text",
                               "text": {
-                                "content": "MG PO ",
+                                "content": "MG + MG, YS digi",
                                 "link": null
                               },
                               "annotations": {
@@ -11227,7 +11229,7 @@
                                 "code": false,
                                 "color": "default"
                               },
-                              "plain_text": "MG PO ",
+                              "plain_text": "MG + MG, YS digi",
                               "href": null
                             }
                           ]
@@ -14679,6 +14681,13 @@
                         ]
                       }
                     },
+                    "Note": {
+                      "id": "~Wmn",
+                      "name": "Note",
+                      "description": null,
+                      "type": "rich_text",
+                      "rich_text": {}
+                    },
                     "Joiner": {
                       "id": "title",
                       "name": "Joiner",
@@ -14730,6 +14739,11 @@
                             "name": "Yes",
                             "color": "green"
                           }
+                        },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
                         },
                         "Joiner": {
                           "id": "title",
@@ -14794,7 +14808,34 @@
                         "Paid?": {
                           "id": "er%60%3C",
                           "type": "select",
-                          "select": null
+                          "select": {
+                            "id": "jQHG",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "1.58€ to be deducted from EMS",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "1.58€ to be deducted from EMS",
+                              "href": null
+                            }
+                          ]
                         },
                         "Joiner": {
                           "id": "title",
@@ -14865,6 +14906,11 @@
                             "color": "green"
                           }
                         },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
+                        },
                         "Joiner": {
                           "id": "title",
                           "type": "title",
@@ -14933,6 +14979,11 @@
                             "name": "Yes",
                             "color": "green"
                           }
+                        },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
                         },
                         "Joiner": {
                           "id": "title",
@@ -15003,6 +15054,11 @@
                             "color": "green"
                           }
                         },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
+                        },
                         "Joiner": {
                           "id": "title",
                           "type": "title",
@@ -15071,6 +15127,11 @@
                             "name": "Yes",
                             "color": "green"
                           }
+                        },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
                         },
                         "Joiner": {
                           "id": "title",
@@ -15141,6 +15202,11 @@
                             "color": "green"
                           }
                         },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
+                        },
                         "Joiner": {
                           "id": "title",
                           "type": "title",
@@ -15209,6 +15275,11 @@
                             "name": "Yes",
                             "color": "green"
                           }
+                        },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
                         },
                         "Joiner": {
                           "id": "title",
@@ -15279,6 +15350,11 @@
                             "color": "green"
                           }
                         },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
+                        },
                         "Joiner": {
                           "id": "title",
                           "type": "title",
@@ -15347,6 +15423,11 @@
                             "name": "Yes",
                             "color": "green"
                           }
+                        },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
                         },
                         "Joiner": {
                           "id": "title",
@@ -15417,6 +15498,11 @@
                             "color": "green"
                           }
                         },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
+                        },
                         "Joiner": {
                           "id": "title",
                           "type": "title",
@@ -15485,6 +15571,11 @@
                             "name": "Yes",
                             "color": "green"
                           }
+                        },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
                         },
                         "Joiner": {
                           "id": "title",
@@ -31672,7 +31763,7 @@
                     "id": "3ec22f6c-4dbf-802f-90be-c83f18a30b2c",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "Necklace: x3 "
+                    "text": "Necklace: x3 ✅✅✅"
                   },
                   {
                     "id": "3ec22f6c-4dbf-80c3-9f8c-f716327c9b6a",
@@ -31684,7 +31775,7 @@
                     "id": "3ec22f6c-4dbf-80c7-9c22-f9b6770a036a",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "Plush sea collection:\nHJ x3 \nYH x2 \nYS x1 \nSN x5 \nMG x2 \nWY x1 \nJH x1 "
+                    "text": "Plush sea collection:\nHJ x3 ✅✅✅\nYH x2 ✅✅\nYS x1 ✅\nSN x5 ✅✅✅✅✅\nMG x2 ✅✅\nWY x1 ✅\nJH x1 ✅"
                   },
                   {
                     "id": "3ec22f6c-4dbf-8043-a229-d3092214f488",
@@ -31696,7 +31787,7 @@
                     "id": "3ec22f6c-4dbf-8019-b72e-efe0f40e651a",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "Lucky fish charm:\nHJ x1 \nYS x2 \nJH x1 "
+                    "text": "Lucky fish charm:\nHJ x1 ✅\nYS x2 ✅✅\nJH x1 ✅"
                   },
                   {
                     "id": "3ec22f6c-4dbf-805f-844a-fcc0d0a2cc5b",
@@ -31708,7 +31799,7 @@
                     "id": "3ec22f6c-4dbf-80f6-8f0a-f3fac21e0d95",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "Random photo card packs: x25"
+                    "text": "Random photo card packs: x25✅"
                   },
                   {
                     "id": "3ec22f6c-4dbf-80d2-9ce0-da1ba679ccd4",
@@ -31720,7 +31811,7 @@
                     "id": "3ec22f6c-4dbf-8090-bc4d-c26f5fdbea6d",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "Cable protective figure:\nHJ x1 \nYH x1 "
+                    "text": "Cable protective figure:\nHJ x1 ✅\nYH x1 ✅"
                   },
                   {
                     "id": "3ec22f6c-4dbf-80e3-940c-d8561ff02907",
@@ -31732,7 +31823,7 @@
                     "id": "3ea22f6c-4dbf-8072-8aa1-f38895ab338b",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "Mini pouch:\nSH x1 \nSN x1 \nMG x1 "
+                    "text": "Mini pouch:\nSH x1 ✅\nSN x1 ✅\nMG x1 ✅"
                   },
                   {
                     "id": "3ec22f6c-4dbf-80df-a642-e0ac821f2cfd",
@@ -31744,7 +31835,7 @@
                     "id": "3ec22f6c-4dbf-800b-b3d3-f12dcf0a3b78",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "Iida:\nBlanket x1\nPhotocard pack x10"
+                    "text": "Iida:\nBlanket x1 ✅\nPhotocard pack x10✅✅✅✅✅"
                   }
                 ]
               },
