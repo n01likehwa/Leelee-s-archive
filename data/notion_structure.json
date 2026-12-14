@@ -299,6 +299,71 @@
                             },
                             "entries": [
                               {
+                                "id": "43522f6c-4dbf-8035-be51-c412bd64d652",
+                                "go_page_id": null,
+                                "title": "v11v1117",
+                                "accessible": true,
+                                "properties": {
+                                  "Paid?": {
+                                    "id": "%3EUWh",
+                                    "type": "checkbox",
+                                    "checkbox": true
+                                  },
+                                  "Claims": {
+                                    "id": "VZXY",
+                                    "type": "rich_text",
+                                    "rich_text": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "Poca x2",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "Poca x2",
+                                        "href": null
+                                      }
+                                    ]
+                                  },
+                                  "Initials": {
+                                    "id": "WChs",
+                                    "type": "number",
+                                    "number": 5
+                                  },
+                                  "Joiner": {
+                                    "id": "title",
+                                    "type": "title",
+                                    "title": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "v11v1117",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "v11v1117",
+                                        "href": null
+                                      }
+                                    ]
+                                  }
+                                },
+                                "content": []
+                              },
+                              {
                                 "id": "41322f6c-4dbf-8018-8f25-edf4db8edc28",
                                 "go_page_id": null,
                                 "title": "stay.tiny_moa_trades 🌸",
@@ -2404,7 +2469,7 @@
                                       {
                                         "type": "text",
                                         "text": {
-                                          "content": "HJ, SN full",
+                                          "content": "HJ, SN full + extra photobook",
                                           "link": null
                                         },
                                         "annotations": {
@@ -2415,7 +2480,7 @@
                                           "code": false,
                                           "color": "default"
                                         },
-                                        "plain_text": "HJ, SN full",
+                                        "plain_text": "HJ, SN full + extra photobook",
                                         "href": null
                                       }
                                     ]
@@ -2423,7 +2488,7 @@
                                   "Initials": {
                                     "id": "WChs",
                                     "type": "number",
-                                    "number": 29.7
+                                    "number": 34.7
                                   },
                                   "Joiner": {
                                     "id": "title",
@@ -3093,6 +3158,71 @@
                             },
                             "entries": [
                               {
+                                "id": "43522f6c-4dbf-800b-b6ef-c87c84305b0b",
+                                "go_page_id": null,
+                                "title": "v11v1117",
+                                "accessible": true,
+                                "properties": {
+                                  "Claims": {
+                                    "id": "VZXY",
+                                    "type": "rich_text",
+                                    "rich_text": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "POCA x1",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "POCA x1",
+                                        "href": null
+                                      }
+                                    ]
+                                  },
+                                  "Initials": {
+                                    "id": "WChs",
+                                    "type": "number",
+                                    "number": 2.5
+                                  },
+                                  "Paid?": {
+                                    "id": "v%7CRu",
+                                    "type": "checkbox",
+                                    "checkbox": true
+                                  },
+                                  "Joiner": {
+                                    "id": "title",
+                                    "type": "title",
+                                    "title": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "v11v1117",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "v11v1117",
+                                        "href": null
+                                      }
+                                    ]
+                                  }
+                                },
+                                "content": []
+                              },
+                              {
                                 "id": "40f22f6c-4dbf-80e7-9026-d34135aa8a7d",
                                 "go_page_id": null,
                                 "title": "scarlettionas ⭐️",
@@ -3235,7 +3365,7 @@
                                       {
                                         "type": "text",
                                         "text": {
-                                          "content": "MG ",
+                                          "content": "MG + poca",
                                           "link": null
                                         },
                                         "annotations": {
@@ -3246,7 +3376,7 @@
                                           "code": false,
                                           "color": "default"
                                         },
-                                        "plain_text": "MG ",
+                                        "plain_text": "MG + poca",
                                         "href": null
                                       }
                                     ]
@@ -3254,7 +3384,7 @@
                                   "Initials": {
                                     "id": "WChs",
                                     "type": "number",
-                                    "number": 12.9
+                                    "number": 15.4
                                   },
                                   "Paid?": {
                                     "id": "v%7CRu",
@@ -9682,7 +9812,7 @@
                 },
                 {
                   "id": "Jh:L",
-                  "name": "Collecting initials 💶",
+                  "name": "Collecting initials",
                   "color": "purple",
                   "description": null
                 }
@@ -9698,6 +9828,590 @@
           }
         },
         "entries": [
+          {
+            "id": "43522f6c-4dbf-80d1-b6fa-ca657632e868",
+            "go_page_id": "b7f22f6c-4dbf-82f3-8bf9-81476f64d1b6",
+            "title": "Apple Music 5.0",
+            "accessible": true,
+            "properties": {
+              "Note": {
+                "id": "Q%5Csm",
+                "type": "rich_text",
+                "rich_text": []
+              },
+              "Status": {
+                "id": "rxzV",
+                "type": "select",
+                "select": {
+                  "id": "Jh:L",
+                  "name": "Collecting initials",
+                  "color": "purple"
+                }
+              },
+              "GO": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "mention",
+                    "mention": {
+                      "type": "page",
+                      "page": {
+                        "id": "b7f22f6c-4dbf-82f3-8bf9-81476f64d1b6"
+                      }
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Apple Music 5.0",
+                    "href": "https://app.notion.com/p/b7f22f6c4dbf82f38bf981476f64d1b6"
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " ",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "content": [
+              {
+                "id": "ffa22f6c-4dbf-83aa-887b-016eb68b3d0e",
+                "type": "paragraph",
+                "has_children": false,
+                "text": "“School uniform” ver. "
+              },
+              {
+                "id": "43522f6c-4dbf-80de-adce-ebeac368e300",
+                "type": "image",
+                "has_children": false
+              },
+              {
+                "id": "43522f6c-4dbf-8020-8281-e31864a14695",
+                "type": "paragraph",
+                "has_children": false,
+                "text": ""
+              },
+              {
+                "id": "23c22f6c-4dbf-8321-9417-01da80f8a602",
+                "type": "quote",
+                "has_children": true,
+                "text": "",
+                "children": [
+                  {
+                    "id": "1c222f6c-4dbf-833f-b0d8-81875024da1f",
+                    "type": "paragraph",
+                    "has_children": false,
+                    "text": "Hosted by @n01likehwa"
+                  }
+                ]
+              },
+              {
+                "id": "44222f6c-4dbf-8392-a2d5-81ef15716b1a",
+                "type": "divider",
+                "has_children": false
+              },
+              {
+                "id": "20622f6c-4dbf-8296-940b-01b237fac3c9",
+                "type": "callout",
+                "has_children": true,
+                "text": "",
+                "children": [
+                  {
+                    "id": "db422f6c-4dbf-83b5-b4bc-811e5450b73d",
+                    "type": "unsupported",
+                    "has_children": false
+                  }
+                ]
+              },
+              {
+                "id": "d5e22f6c-4dbf-83fc-8007-01138bcda27c",
+                "type": "divider",
+                "has_children": false
+              },
+              {
+                "id": "4b922f6c-4dbf-825a-9051-818f8d250c08",
+                "type": "paragraph",
+                "has_children": false,
+                "text": ""
+              },
+              {
+                "id": "12922f6c-4dbf-837f-8b4b-81b1fc1becb6",
+                "type": "heading_4",
+                "has_children": false,
+                "text": "Claims:"
+              },
+              {
+                "id": "43522f6c-4dbf-8028-9852-ca1e643ff49b",
+                "type": "paragraph",
+                "has_children": false,
+                "text": "HJ🌌\nSH🪽\nYH🌌\nYS🌱\nSN⭐️\nMG🧸\nWY⭐️\nJH🌱"
+              },
+              {
+                "id": "43522f6c-4dbf-8003-91cc-e980a574f1e7",
+                "type": "paragraph",
+                "has_children": false,
+                "text": "ID [sorted] 🌱⭐️🌌☑️"
+              },
+              {
+                "id": "a1522f6c-4dbf-8211-9e6e-81cf07b7b69b",
+                "type": "paragraph",
+                "has_children": false,
+                "text": ""
+              },
+              {
+                "id": "b3822f6c-4dbf-82a0-aa63-81e66f3f5087",
+                "type": "paragraph",
+                "has_children": false,
+                "text": ""
+              },
+              {
+                "id": "fb822f6c-4dbf-82d1-a950-0112e1499d40",
+                "type": "child_database",
+                "has_children": false,
+                "database": {
+                  "title": "",
+                  "properties": {
+                    "Initials": {
+                      "id": "A%3FYa",
+                      "name": "Initials",
+                      "description": null,
+                      "type": "number",
+                      "number": {
+                        "format": "number"
+                      }
+                    },
+                    "Claims": {
+                      "id": "LeU%60",
+                      "name": "Claims",
+                      "description": null,
+                      "type": "rich_text",
+                      "rich_text": {}
+                    },
+                    "Paid?": {
+                      "id": "_%3Bdj",
+                      "name": "Paid?",
+                      "description": null,
+                      "type": "select",
+                      "select": {
+                        "options": [
+                          {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green",
+                            "description": null
+                          }
+                        ]
+                      }
+                    },
+                    "Joiner": {
+                      "id": "title",
+                      "name": "Joiner",
+                      "description": null,
+                      "type": "title",
+                      "title": {}
+                    }
+                  },
+                  "entries": [
+                    {
+                      "id": "43522f6c-4dbf-80e9-a62c-d2a8b6b712e1",
+                      "go_page_id": null,
+                      "title": "cap.n.aong 🌌",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 11.4
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "HJ, JH PO + ID",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "HJ, JH PO + ID",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "cap.n.aong 🌌",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "cap.n.aong 🌌",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
+                      "id": "43522f6c-4dbf-80ab-8636-ec16b7b97590",
+                      "go_page_id": null,
+                      "title": "fixonsnova 🧸",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 5.7
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "MG PO",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "MG PO",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": null
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "fixonsnova 🧸",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "fixonsnova 🧸",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
+                      "id": "43522f6c-4dbf-80e0-a04a-c090967aab3b",
+                      "go_page_id": null,
+                      "title": "ateezfrst ⭐️",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 11.4
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "SN, WY PO + ID",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "SN, WY PO + ID",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": null
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "ateezfrst ⭐️",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "ateezfrst ⭐️",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
+                      "id": "43522f6c-4dbf-80e6-885d-e1759689593d",
+                      "go_page_id": null,
+                      "title": "way.0615 🌱",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 11.4
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "YS, JH PO + ID",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "YS, JH PO + ID",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "way.0615 🌱",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "way.0615 🌱",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
+                      "id": "8c822f6c-4dbf-83e1-b832-015f11fd3ef1",
+                      "go_page_id": null,
+                      "title": "🪽 GOM",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 5.7
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "SH PO",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "SH PO",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "🪽 GOM",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "🪽 GOM",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "76122f6c-4dbf-82f5-824a-011ca4271aac",
+                "type": "divider",
+                "has_children": false
+              },
+              {
+                "id": "b7022f6c-4dbf-82b5-93fa-0147e003af8e",
+                "type": "paragraph",
+                "has_children": false,
+                "text": " ˚₊✧ ꒰ঌ ✧ ໒꒱ ✧₊˚"
+              },
+              {
+                "id": "2f022f6c-4dbf-8255-8e1a-011ebe170a88",
+                "type": "divider",
+                "has_children": false
+              },
+              {
+                "id": "3c422f6c-4dbf-822d-a61d-01145a2095b8",
+                "type": "quote",
+                "has_children": false,
+                "text": "Thank you so much for joining my GO! "
+              },
+              {
+                "id": "3e522f6c-4dbf-82ba-b481-010cebecd09f",
+                "type": "paragraph",
+                "has_children": false,
+                "text": "I hope you had a great experience! I’m always looking for ways to improve, so I’d love to hear your feedback"
+              },
+              {
+                "id": "65722f6c-4dbf-82bf-9e07-81de26fdb6d4",
+                "type": "paragraph",
+                "has_children": false,
+                "text": "The form takes just 1–2 minutes and is completely anonymous. Thank you for your time and support! ♡"
+              },
+              {
+                "id": "72122f6c-4dbf-8370-997e-8158b1ac4834",
+                "type": "paragraph",
+                "has_children": false,
+                "text": "https://forms.fillout.com/t/hisFmdphg1us"
+              }
+            ]
+          },
           {
             "id": "43222f6c-4dbf-80e7-9357-f32d28a1b913",
             "go_page_id": "e0222f6c-4dbf-82c2-8192-01b0735b6d2d",
@@ -9874,7 +10588,7 @@
                 "id": "43222f6c-4dbf-8010-8da0-ddaea14c96ee",
                 "type": "paragraph",
                 "has_children": false,
-                "text": "☑️☑️☑️☑️☑️[☑️☑️☑️] | Hongjoong\n🥹☑️☑️☑️☑️[☑️☑️☑️] | Seonghwa\n🩶🌝🐻‍❄️💕☑️[☑️☑️☑️] | Yunho\n🫂🤍🫐🥹⏳[☑️☑️☑️] | Yeosang\n💙🫂☑️☑️☑️[☑️☑️☑️] | San\n🌝⏳☑️☑️☑️[☑️☑️☑️] | Mingi\n🍊🫐☑️☑️☑️[☑️☑️☑️] | Wooyoung\n☑️☑️☑️☑️☑️[☑️☑️☑️] | Jongho"
+                "text": "🍄☑️☑️☑️☑️[☑️☑️☑️] | Hongjoong\n🥹☑️☑️☑️☑️[☑️☑️☑️] | Seonghwa\n🩶🌝🐻‍❄️💕☑️[☑️☑️☑️] | Yunho\n🫂🤍🫐🥹⏳[☑️☑️☑️] | Yeosang\n💙🫂☑️☑️☑️[☑️☑️☑️] | San\n🌝⏳☑️☑️☑️[☑️☑️☑️] | Mingi\n🍊🫐☑️☑️☑️[☑️☑️☑️] | Wooyoung\n☑️☑️☑️☑️☑️[☑️☑️☑️] | Jongho"
               },
               {
                 "id": "43222f6c-4dbf-8055-8ccb-fd48be511c87",
@@ -9936,6 +10650,75 @@
                     }
                   },
                   "entries": [
+                    {
+                      "id": "43522f6c-4dbf-80cd-835b-d3ed81589cd9",
+                      "go_page_id": null,
+                      "title": "music11.23 🍄",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 3.3
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "HJ digi ",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "HJ digi ",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "music11.23 🍄",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "music11.23 🍄",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
                     {
                       "id": "43522f6c-4dbf-803a-8aac-e096fd0c51ba",
                       "go_page_id": null,
@@ -17883,6 +18666,71 @@
                   },
                   "entries": [
                     {
+                      "id": "43522f6c-4dbf-8035-be51-c412bd64d652",
+                      "go_page_id": null,
+                      "title": "v11v1117",
+                      "accessible": true,
+                      "properties": {
+                        "Paid?": {
+                          "id": "%3EUWh",
+                          "type": "checkbox",
+                          "checkbox": true
+                        },
+                        "Claims": {
+                          "id": "VZXY",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Poca x2",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Poca x2",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Initials": {
+                          "id": "WChs",
+                          "type": "number",
+                          "number": 5
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "v11v1117",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "v11v1117",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
                       "id": "41322f6c-4dbf-8018-8f25-edf4db8edc28",
                       "go_page_id": null,
                       "title": "stay.tiny_moa_trades 🌸",
@@ -20015,7 +20863,7 @@
                             {
                               "type": "text",
                               "text": {
-                                "content": "HJ, SN full",
+                                "content": "HJ, SN full + extra photobook",
                                 "link": null
                               },
                               "annotations": {
@@ -20026,7 +20874,7 @@
                                 "code": false,
                                 "color": "default"
                               },
-                              "plain_text": "HJ, SN full",
+                              "plain_text": "HJ, SN full + extra photobook",
                               "href": null
                             }
                           ]
@@ -20034,7 +20882,7 @@
                         "Initials": {
                           "id": "WChs",
                           "type": "number",
-                          "number": 29.7
+                          "number": 34.7
                         },
                         "Joiner": {
                           "id": "title",
@@ -20713,6 +21561,71 @@
                   },
                   "entries": [
                     {
+                      "id": "43522f6c-4dbf-800b-b6ef-c87c84305b0b",
+                      "go_page_id": null,
+                      "title": "v11v1117",
+                      "accessible": true,
+                      "properties": {
+                        "Claims": {
+                          "id": "VZXY",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "POCA x1",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "POCA x1",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Initials": {
+                          "id": "WChs",
+                          "type": "number",
+                          "number": 2.5
+                        },
+                        "Paid?": {
+                          "id": "v%7CRu",
+                          "type": "checkbox",
+                          "checkbox": true
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "v11v1117",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "v11v1117",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
                       "id": "40f22f6c-4dbf-80e7-9026-d34135aa8a7d",
                       "go_page_id": null,
                       "title": "scarlettionas ⭐️",
@@ -20855,7 +21768,7 @@
                             {
                               "type": "text",
                               "text": {
-                                "content": "MG ",
+                                "content": "MG + poca",
                                 "link": null
                               },
                               "annotations": {
@@ -20866,7 +21779,7 @@
                                 "code": false,
                                 "color": "default"
                               },
-                              "plain_text": "MG ",
+                              "plain_text": "MG + poca",
                               "href": null
                             }
                           ]
@@ -20874,7 +21787,7 @@
                         "Initials": {
                           "id": "WChs",
                           "type": "number",
-                          "number": 12.9
+                          "number": 15.4
                         },
                         "Paid?": {
                           "id": "v%7CRu",
