@@ -12115,7 +12115,7 @@
                             {
                               "type": "text",
                               "text": {
-                                "content": "SN, MG PO",
+                                "content": "SN, MG PO + raffled WY broadie",
                                 "link": null
                               },
                               "annotations": {
@@ -12126,7 +12126,7 @@
                                 "code": false,
                                 "color": "default"
                               },
-                              "plain_text": "SN, MG PO",
+                              "plain_text": "SN, MG PO + raffled WY broadie",
                               "href": null
                             }
                           ]
@@ -14698,6 +14698,80 @@
                   },
                   "entries": [
                     {
+                      "id": "43722f6c-4dbf-8065-9995-d9e59401c11c",
+                      "go_page_id": null,
+                      "title": "hyujming 🦇",
+                      "accessible": true,
+                      "properties": {
+                        "Claims": {
+                          "id": "VZXY",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "MG PO ",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "MG PO ",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Initials": {
+                          "id": "WChs",
+                          "type": "number",
+                          "number": 8
+                        },
+                        "Paid?": {
+                          "id": "er%60%3C",
+                          "type": "select",
+                          "select": {
+                            "id": "jQHG",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Note": {
+                          "id": "~Wmn",
+                          "type": "rich_text",
+                          "rich_text": []
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "hyujming 🦇",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "hyujming 🦇",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
                       "id": "42e22f6c-4dbf-809d-a902-de4bb9689673",
                       "go_page_id": null,
                       "title": "choisanified 🐛",
@@ -15652,7 +15726,7 @@
                     "id": "41e22f6c-4dbf-8054-898f-df31867b3daf",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "MG🐥🪽"
+                    "text": "MG🐥🦇"
                   },
                   {
                     "id": "41e22f6c-4dbf-802c-9bcf-d177823377ac",
