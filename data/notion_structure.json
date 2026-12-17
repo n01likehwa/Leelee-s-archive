@@ -9918,8 +9918,8 @@
                 },
                 {
                   "id": "b8f2bbcb-0324-4d0d-a384-2370a9c34765",
-                  "name": "On hand 🌧️",
-                  "color": "yellow",
+                  "name": "On hand",
+                  "color": "pink",
                   "description": null
                 },
                 {
@@ -25695,9 +25695,9 @@
                 "id": "rxzV",
                 "type": "select",
                 "select": {
-                  "id": "O~c\\",
-                  "name": "OTW ✈️",
-                  "color": "orange"
+                  "id": "b8f2bbcb-0324-4d0d-a384-2370a9c34765",
+                  "name": "On hand",
+                  "color": "pink"
                 }
               },
               "GO": {
