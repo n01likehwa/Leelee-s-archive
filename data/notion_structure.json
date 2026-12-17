@@ -299,6 +299,71 @@
                             },
                             "entries": [
                               {
+                                "id": "43922f6c-4dbf-809e-867a-d75bce7f0ec6",
+                                "go_page_id": null,
+                                "title": "jaqueline.xandra 👽",
+                                "accessible": true,
+                                "properties": {
+                                  "Paid?": {
+                                    "id": "%3EUWh",
+                                    "type": "checkbox",
+                                    "checkbox": false
+                                  },
+                                  "Claims": {
+                                    "id": "VZXY",
+                                    "type": "rich_text",
+                                    "rich_text": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "YH, SN PO",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "YH, SN PO",
+                                        "href": null
+                                      }
+                                    ]
+                                  },
+                                  "Initials": {
+                                    "id": "WChs",
+                                    "type": "number",
+                                    "number": 18
+                                  },
+                                  "Joiner": {
+                                    "id": "title",
+                                    "type": "title",
+                                    "title": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "jaqueline.xandra 👽",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "jaqueline.xandra 👽",
+                                        "href": null
+                                      }
+                                    ]
+                                  }
+                                },
+                                "content": []
+                              },
+                              {
                                 "id": "43522f6c-4dbf-8035-be51-c412bd64d652",
                                 "go_page_id": null,
                                 "title": "v11v1117",
@@ -1088,12 +1153,6 @@
                           "text": "Leftovers (raffled: MG x1, JH x1"
                         },
                         {
-                          "id": "43022f6c-4dbf-8072-8858-d97455a96a1a",
-                          "type": "paragraph",
-                          "has_children": false,
-                          "text": "Leftovers (covered by GOM): YH x1, SN x1 + 2x albums"
-                        },
-                        {
                           "id": "5b422f6c-4dbf-8349-a5bd-81cc0f8f2b5e",
                           "type": "toggle",
                           "has_children": true,
@@ -1115,7 +1174,7 @@
                               "id": "2b022f6c-4dbf-83e2-be68-01bbf10d0b2a",
                               "type": "paragraph",
                               "has_children": false,
-                              "text": "YH🤍🌝"
+                              "text": "YH🤍🌝👽"
                             },
                             {
                               "id": "21822f6c-4dbf-83e8-a7ed-81a6ab5052e9",
@@ -1127,7 +1186,7 @@
                               "id": "40f22f6c-4dbf-806b-a6e1-c6997db87099",
                               "type": "paragraph",
                               "has_children": false,
-                              "text": "SN🧋🌸"
+                              "text": "SN🧋🌸👽"
                             },
                             {
                               "id": "40f22f6c-4dbf-80fd-bbe9-c57bd11dd12d",
@@ -3158,6 +3217,71 @@
                             },
                             "entries": [
                               {
+                                "id": "43922f6c-4dbf-803e-a1d9-e195658d75e2",
+                                "go_page_id": null,
+                                "title": "jaqueline.xandra 👽",
+                                "accessible": true,
+                                "properties": {
+                                  "Claims": {
+                                    "id": "VZXY",
+                                    "type": "rich_text",
+                                    "rich_text": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "YH PO",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "YH PO",
+                                        "href": null
+                                      }
+                                    ]
+                                  },
+                                  "Initials": {
+                                    "id": "WChs",
+                                    "type": "number",
+                                    "number": 10
+                                  },
+                                  "Paid?": {
+                                    "id": "v%7CRu",
+                                    "type": "checkbox",
+                                    "checkbox": false
+                                  },
+                                  "Joiner": {
+                                    "id": "title",
+                                    "type": "title",
+                                    "title": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "jaqueline.xandra 👽",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "jaqueline.xandra 👽",
+                                        "href": null
+                                      }
+                                    ]
+                                  }
+                                },
+                                "content": []
+                              },
+                              {
                                 "id": "43522f6c-4dbf-800b-b6ef-c87c84305b0b",
                                 "go_page_id": null,
                                 "title": "v11v1117",
@@ -3684,7 +3808,7 @@
                           "id": "43022f6c-4dbf-80a7-b94c-de7641fde4dc",
                           "type": "paragraph",
                           "has_children": false,
-                          "text": "Leftovers covered by GOM: YH x1, YS x1 + 2x poca"
+                          "text": "Leftovers covered by GOM: YS x1"
                         },
                         {
                           "id": "43022f6c-4dbf-802a-b991-ff72fb0d254d",
@@ -3720,13 +3844,13 @@
                               "id": "83322f6c-4dbf-8232-a72e-01238df02e4a",
                               "type": "paragraph",
                               "has_children": false,
-                              "text": "YH🌱🦕"
+                              "text": "YH🌱🦕👽"
                             },
                             {
                               "id": "a4922f6c-4dbf-8338-8d6d-0159f8b50f16",
                               "type": "paragraph",
                               "has_children": false,
-                              "text": "YS🌱🦕"
+                              "text": "YS🌱🦕🪽"
                             },
                             {
                               "id": "cba22f6c-4dbf-8325-b099-0155d056ef3f",
@@ -18831,6 +18955,71 @@
                   },
                   "entries": [
                     {
+                      "id": "43922f6c-4dbf-809e-867a-d75bce7f0ec6",
+                      "go_page_id": null,
+                      "title": "jaqueline.xandra 👽",
+                      "accessible": true,
+                      "properties": {
+                        "Paid?": {
+                          "id": "%3EUWh",
+                          "type": "checkbox",
+                          "checkbox": false
+                        },
+                        "Claims": {
+                          "id": "VZXY",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "YH, SN PO",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "YH, SN PO",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Initials": {
+                          "id": "WChs",
+                          "type": "number",
+                          "number": 18
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "jaqueline.xandra 👽",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "jaqueline.xandra 👽",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
                       "id": "43522f6c-4dbf-8035-be51-c412bd64d652",
                       "go_page_id": null,
                       "title": "v11v1117",
@@ -19620,12 +19809,6 @@
                 "text": "Leftovers (raffled: MG x1, JH x1"
               },
               {
-                "id": "43022f6c-4dbf-8072-8858-d97455a96a1a",
-                "type": "paragraph",
-                "has_children": false,
-                "text": "Leftovers (covered by GOM): YH x1, SN x1 + 2x albums"
-              },
-              {
                 "id": "5b422f6c-4dbf-8349-a5bd-81cc0f8f2b5e",
                 "type": "toggle",
                 "has_children": true,
@@ -19647,7 +19830,7 @@
                     "id": "2b022f6c-4dbf-83e2-be68-01bbf10d0b2a",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "YH🤍🌝"
+                    "text": "YH🤍🌝👽"
                   },
                   {
                     "id": "21822f6c-4dbf-83e8-a7ed-81a6ab5052e9",
@@ -19659,7 +19842,7 @@
                     "id": "40f22f6c-4dbf-806b-a6e1-c6997db87099",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "SN🧋🌸"
+                    "text": "SN🧋🌸👽"
                   },
                   {
                     "id": "40f22f6c-4dbf-80fd-bbe9-c57bd11dd12d",
@@ -21726,6 +21909,71 @@
                   },
                   "entries": [
                     {
+                      "id": "43922f6c-4dbf-803e-a1d9-e195658d75e2",
+                      "go_page_id": null,
+                      "title": "jaqueline.xandra 👽",
+                      "accessible": true,
+                      "properties": {
+                        "Claims": {
+                          "id": "VZXY",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "YH PO",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "YH PO",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Initials": {
+                          "id": "WChs",
+                          "type": "number",
+                          "number": 10
+                        },
+                        "Paid?": {
+                          "id": "v%7CRu",
+                          "type": "checkbox",
+                          "checkbox": false
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "jaqueline.xandra 👽",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "jaqueline.xandra 👽",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
                       "id": "43522f6c-4dbf-800b-b6ef-c87c84305b0b",
                       "go_page_id": null,
                       "title": "v11v1117",
@@ -22252,7 +22500,7 @@
                 "id": "43022f6c-4dbf-80a7-b94c-de7641fde4dc",
                 "type": "paragraph",
                 "has_children": false,
-                "text": "Leftovers covered by GOM: YH x1, YS x1 + 2x poca"
+                "text": "Leftovers covered by GOM: YS x1"
               },
               {
                 "id": "43022f6c-4dbf-802a-b991-ff72fb0d254d",
@@ -22288,13 +22536,13 @@
                     "id": "83322f6c-4dbf-8232-a72e-01238df02e4a",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "YH🌱🦕"
+                    "text": "YH🌱🦕👽"
                   },
                   {
                     "id": "a4922f6c-4dbf-8338-8d6d-0159f8b50f16",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "YS🌱🦕"
+                    "text": "YS🌱🦕🪽"
                   },
                   {
                     "id": "cba22f6c-4dbf-8325-b099-0155d056ef3f",
