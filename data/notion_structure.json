@@ -10028,12 +10028,6 @@
                 "has_children": false
               },
               {
-                "id": "43922f6c-4dbf-8033-bc7a-ca1114cc13fb",
-                "type": "paragraph",
-                "has_children": false,
-                "text": ""
-              },
-              {
                 "id": "09e22f6c-4dbf-82ff-80fe-81fd89b2fe70",
                 "type": "quote",
                 "has_children": true,
@@ -10080,7 +10074,7 @@
                 "id": "43922f6c-4dbf-8023-b285-de28c6aad43f",
                 "type": "paragraph",
                 "has_children": false,
-                "text": "🌌▫️ | Hongjoong\n☑️🪽 | Seonghwa\n☑️▫️ | Yunho\n☑️▫️ | Yeosang\n🐈‍⬛▫️ | San\n☑️▫️ | Mingi\n🐈‍⬛▫️ | Wooyoung\n🌌▫️ | Jongho"
+                "text": "🌌▫️ | Hongjoong\n🐰🪽 | Seonghwa\n🧡▫️ | Yunho\n🧡▫️ | Yeosang\n🐈‍⬛▫️ | San\n💛▫️ | Mingi\n🐈‍⬛▫️ | Wooyoung\n🌌▫️ | Jongho"
               },
               {
                 "id": "6d222f6c-4dbf-83d0-bde8-813132e153fd",
@@ -10136,6 +10130,209 @@
                     }
                   },
                   "entries": [
+                    {
+                      "id": "43a22f6c-4dbf-80a0-88e0-f70606f13106",
+                      "go_page_id": null,
+                      "title": "byeoli.hwa 🐰",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 12
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "SH + x1 photobook",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "SH + x1 photobook",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": null
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "byeoli.hwa 🐰",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "byeoli.hwa 🐰",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
+                      "id": "43a22f6c-4dbf-8047-9613-dd7c2b603814",
+                      "go_page_id": null,
+                      "title": "bathoryslake.sells 🧡",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 24
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "YH, YS + 2x photobook",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "YH, YS + 2x photobook",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "bathoryslake.sells 🧡",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "bathoryslake.sells 🧡",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
+                      "id": "43a22f6c-4dbf-802a-9a45-c9c9fade6620",
+                      "go_page_id": null,
+                      "title": "keepcalm_fixon 💛",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 12
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "MG + photobook x1",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "MG + photobook x1",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "keepcalm_fixon 💛",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "keepcalm_fixon 💛",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
                     {
                       "id": "43a22f6c-4dbf-80d8-bd4b-ca0193c10c0a",
                       "go_page_id": null,
@@ -10279,7 +10476,7 @@
                         "Initials": {
                           "id": "A%3FYa",
                           "type": "number",
-                          "number": 84
+                          "number": 12
                         },
                         "Claims": {
                           "id": "LeU%60",
@@ -10288,7 +10485,7 @@
                             {
                               "type": "text",
                               "text": {
-                                "content": "SH x2, YH, YS, SN, MG, WY + x7 photobook",
+                                "content": "SH + x1 photobook",
                                 "link": null
                               },
                               "annotations": {
@@ -10299,7 +10496,7 @@
                                 "code": false,
                                 "color": "default"
                               },
-                              "plain_text": "SH x2, YH, YS, SN, MG, WY + x7 photobook",
+                              "plain_text": "SH + x1 photobook",
                               "href": null
                             }
                           ]
