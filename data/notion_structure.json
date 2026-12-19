@@ -10811,7 +10811,7 @@
                             {
                               "type": "text",
                               "text": {
-                                "content": "HJ, JH PO + ID",
+                                "content": "HJ, JH PO + ID + GA winner album",
                                 "link": null
                               },
                               "annotations": {
@@ -10822,7 +10822,7 @@
                                 "code": false,
                                 "color": "default"
                               },
-                              "plain_text": "HJ, JH PO + ID",
+                              "plain_text": "HJ, JH PO + ID + GA winner album",
                               "href": null
                             }
                           ]
