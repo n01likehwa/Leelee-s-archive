@@ -307,7 +307,7 @@
                                   "Paid?": {
                                     "id": "%3EUWh",
                                     "type": "checkbox",
-                                    "checkbox": false
+                                    "checkbox": true
                                   },
                                   "Claims": {
                                     "id": "VZXY",
@@ -3217,6 +3217,71 @@
                             },
                             "entries": [
                               {
+                                "id": "43c22f6c-4dbf-803d-a3a4-e07dc5366cc4",
+                                "go_page_id": null,
+                                "title": "lucky_looky00 💖",
+                                "accessible": true,
+                                "properties": {
+                                  "Claims": {
+                                    "id": "VZXY",
+                                    "type": "rich_text",
+                                    "rich_text": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "YS PO",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "YS PO",
+                                        "href": null
+                                      }
+                                    ]
+                                  },
+                                  "Initials": {
+                                    "id": "WChs",
+                                    "type": "number",
+                                    "number": 10
+                                  },
+                                  "Paid?": {
+                                    "id": "v%7CRu",
+                                    "type": "checkbox",
+                                    "checkbox": true
+                                  },
+                                  "Joiner": {
+                                    "id": "title",
+                                    "type": "title",
+                                    "title": [
+                                      {
+                                        "type": "text",
+                                        "text": {
+                                          "content": "lucky_looky00 💖",
+                                          "link": null
+                                        },
+                                        "annotations": {
+                                          "bold": false,
+                                          "italic": false,
+                                          "strikethrough": false,
+                                          "underline": false,
+                                          "code": false,
+                                          "color": "default"
+                                        },
+                                        "plain_text": "lucky_looky00 💖",
+                                        "href": null
+                                      }
+                                    ]
+                                  }
+                                },
+                                "content": []
+                              },
+                              {
                                 "id": "43922f6c-4dbf-803e-a1d9-e195658d75e2",
                                 "go_page_id": null,
                                 "title": "jaqueline.xandra 👽",
@@ -3253,7 +3318,7 @@
                                   "Paid?": {
                                     "id": "v%7CRu",
                                     "type": "checkbox",
-                                    "checkbox": false
+                                    "checkbox": true
                                   },
                                   "Joiner": {
                                     "id": "title",
@@ -3805,12 +3870,6 @@
                           }
                         },
                         {
-                          "id": "43022f6c-4dbf-80a7-b94c-de7641fde4dc",
-                          "type": "paragraph",
-                          "has_children": false,
-                          "text": "Leftovers covered by GOM: YS x1"
-                        },
-                        {
                           "id": "43022f6c-4dbf-802a-b991-ff72fb0d254d",
                           "type": "paragraph",
                           "has_children": false,
@@ -3850,7 +3909,7 @@
                               "id": "a4922f6c-4dbf-8338-8d6d-0159f8b50f16",
                               "type": "paragraph",
                               "has_children": false,
-                              "text": "YS🌱🦕🪽"
+                              "text": "YS🌱🦕💖"
                             },
                             {
                               "id": "cba22f6c-4dbf-8325-b099-0155d056ef3f",
@@ -11363,7 +11422,7 @@
                 "id": "43222f6c-4dbf-8010-8da0-ddaea14c96ee",
                 "type": "paragraph",
                 "has_children": false,
-                "text": "🍄☑️☑️☑️☑️[☑️☑️☑️] | Hongjoong\n🥹☑️☑️☑️☑️[☑️☑️☑️] | Seonghwa\n🩶🌝🐻‍❄️💕☑️[☑️☑️☑️] | Yunho\n🫂🤍🫐🥹🍂[☑️☑️☑️] | Yeosang\n💙🫂☑️☑️☑️[☑️☑️☑️] | San\n🌝🍂☑️☑️☑️[☑️☑️☑️] | Mingi\n🍊🫐☑️☑️☑️[☑️☑️☑️] | Wooyoung\n☑️☑️☑️☑️☑️[☑️☑️☑️] | Jongho"
+                "text": "🍄☑️☑️☑️☑️[☑️☑️☑️] | Hongjoong\n🥹💖☑️☑️☑️[☑️☑️☑️] | Seonghwa\n🩶🌝🐻‍❄️💕☑️[☑️☑️☑️] | Yunho\n🫂🤍🫐🥹🍂[☑️☑️☑️] | Yeosang\n💙🫂☑️☑️☑️[☑️☑️☑️] | San\n🌝🍂☑️☑️☑️[☑️☑️☑️] | Mingi\n🍊🫐☑️☑️☑️[☑️☑️☑️] | Wooyoung\n☑️☑️☑️☑️☑️[☑️☑️☑️] | Jongho"
               },
               {
                 "id": "a4a22f6c-4dbf-82f5-9171-01a4ad764a98",
@@ -11419,6 +11478,75 @@
                     }
                   },
                   "entries": [
+                    {
+                      "id": "43c22f6c-4dbf-8081-8a8d-f414c0ffecd0",
+                      "go_page_id": null,
+                      "title": "lucky_looky00 💖",
+                      "accessible": true,
+                      "properties": {
+                        "Initials": {
+                          "id": "A%3FYa",
+                          "type": "number",
+                          "number": 3.3
+                        },
+                        "Claims": {
+                          "id": "LeU%60",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "SH digi",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "SH digi",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Paid?": {
+                          "id": "_%3Bdj",
+                          "type": "select",
+                          "select": {
+                            "id": "7bf31e1b-3432-41bd-afd8-5743c7272903",
+                            "name": "Yes",
+                            "color": "green"
+                          }
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "lucky_looky00 💖",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "lucky_looky00 💖",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
                     {
                       "id": "43522f6c-4dbf-80cd-835b-d3ed81589cd9",
                       "go_page_id": null,
@@ -19606,7 +19734,7 @@
                         "Paid?": {
                           "id": "%3EUWh",
                           "type": "checkbox",
-                          "checkbox": false
+                          "checkbox": true
                         },
                         "Claims": {
                           "id": "VZXY",
@@ -22552,6 +22680,71 @@
                   },
                   "entries": [
                     {
+                      "id": "43c22f6c-4dbf-803d-a3a4-e07dc5366cc4",
+                      "go_page_id": null,
+                      "title": "lucky_looky00 💖",
+                      "accessible": true,
+                      "properties": {
+                        "Claims": {
+                          "id": "VZXY",
+                          "type": "rich_text",
+                          "rich_text": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "YS PO",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "YS PO",
+                              "href": null
+                            }
+                          ]
+                        },
+                        "Initials": {
+                          "id": "WChs",
+                          "type": "number",
+                          "number": 10
+                        },
+                        "Paid?": {
+                          "id": "v%7CRu",
+                          "type": "checkbox",
+                          "checkbox": true
+                        },
+                        "Joiner": {
+                          "id": "title",
+                          "type": "title",
+                          "title": [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "lucky_looky00 💖",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "lucky_looky00 💖",
+                              "href": null
+                            }
+                          ]
+                        }
+                      },
+                      "content": []
+                    },
+                    {
                       "id": "43922f6c-4dbf-803e-a1d9-e195658d75e2",
                       "go_page_id": null,
                       "title": "jaqueline.xandra 👽",
@@ -22588,7 +22781,7 @@
                         "Paid?": {
                           "id": "v%7CRu",
                           "type": "checkbox",
-                          "checkbox": false
+                          "checkbox": true
                         },
                         "Joiner": {
                           "id": "title",
@@ -23140,12 +23333,6 @@
                 }
               },
               {
-                "id": "43022f6c-4dbf-80a7-b94c-de7641fde4dc",
-                "type": "paragraph",
-                "has_children": false,
-                "text": "Leftovers covered by GOM: YS x1"
-              },
-              {
                 "id": "43022f6c-4dbf-802a-b991-ff72fb0d254d",
                 "type": "paragraph",
                 "has_children": false,
@@ -23185,7 +23372,7 @@
                     "id": "a4922f6c-4dbf-8338-8d6d-0159f8b50f16",
                     "type": "paragraph",
                     "has_children": false,
-                    "text": "YS🌱🦕🪽"
+                    "text": "YS🌱🦕💖"
                   },
                   {
                     "id": "cba22f6c-4dbf-8325-b099-0155d056ef3f",
