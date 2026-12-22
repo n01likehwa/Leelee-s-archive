@@ -15,6 +15,10 @@
     Done: "Finished"
   };
 
+  // --------------------------------------------------
+  // GENERAL HELPERS
+  // --------------------------------------------------
+
   function escapeHtml(value) {
     return String(value ?? "").replace(/[&<>"']/g, char => ({
       "&": "&amp;",
@@ -27,8 +31,10 @@
 
   function safeUrl(url) {
     if (!url) return "";
+
     try {
       const parsed = new URL(url);
+
       return ["https:", "http:", "mailto:"].includes(parsed.protocol)
         ? parsed.href
         : "";
@@ -39,7 +45,10 @@
 
   function renderRichText(items = []) {
     return items.map(item => {
-      let text = escapeHtml(item.plain_text || item.text?.content || "");
+      let text = escapeHtml(
+        item.plain_text || item.text?.content || ""
+      );
+
       const annotations = item.annotations || {};
 
       if (annotations.bold) text = `<strong>${text}</strong>`;
@@ -85,7 +94,10 @@
     }
 
     if (type === "url" || type === "email" || type === "phone_number") {
-      const url = safeUrl(type === "email" ? `mailto:${value}` : value);
+      const url = safeUrl(
+        type === "email" ? `mailto:${value}` : value
+      );
+
       return url
         ? `<a class="go-detail-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(value)}</a>`
         : escapeHtml(value || "");
@@ -93,6 +105,10 @@
 
     return "";
   }
+
+  // --------------------------------------------------
+  // DATABASE RENDERING
+  // --------------------------------------------------
 
   function renderDatabase(database) {
     const entries = database.entries || [];
@@ -153,6 +169,10 @@
     `;
   }
 
+  // --------------------------------------------------
+  // IMAGE RENDERING
+  // --------------------------------------------------
+
   function renderImage(block) {
     const url = safeUrl(block.url);
 
@@ -172,6 +192,10 @@
       </figure>
     `;
   }
+
+  // --------------------------------------------------
+  // CONTENT RENDERING
+  // --------------------------------------------------
 
   function renderBlocks(blocks = []) {
     return blocks.map(block => {
@@ -234,7 +258,11 @@
         return renderImage(block);
       }
 
-      if (type === "bookmark" || type === "embed" || type === "link_preview") {
+      if (
+        type === "bookmark" ||
+        type === "embed" ||
+        type === "link_preview"
+      ) {
         const url = safeUrl(block.url);
 
         return url
@@ -252,17 +280,328 @@
     }).join("");
   }
 
-  function sectionPriority(block) {
-    const text = [
-      block.text || "",
-      ...(block.rich_text || []).map(item => item.plain_text || "")
-    ].join(" ").toLowerCase();
+  // --------------------------------------------------
+  // SECTION HEADING RECOGNITION
+  // --------------------------------------------------
 
-    if (text.includes("joiner")) return 1;
-    if (text.includes("claim")) return 2;
-    if (text.includes("initial")) return 3;
+  function getHeadingText(blocks) {
+    const heading = blocks.find(block =>
+      [
+        "heading_1",
+        "heading_2",
+        "heading_3",
+        "heading_4"
+      ].includes(block.type)
+    );
 
-    return 99;
+    if (!heading) return "";
+
+    return [
+      heading.text || "",
+      ...(heading.rich_text || []).map(item =>
+        item.plain_text || item.text?.content || ""
+      )
+    ].join(" ").trim();
+  }
+
+  function normalizeHeading(value) {
+    return String(value || "")
+      .toLowerCase()
+      .replace(/€/g, " euro ")
+      .replace(/\beur\b/g, " euro ")
+      .replace(/&/g, " and ")
+      .replace(/[+]/g, " and ")
+      .replace(/[\/\\]/g, " and ")
+      .replace(/[()[\]{}.,:;_–—-]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function hasWord(text, words) {
+    return words.some(word => {
+      const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+      return new RegExp(`(^|\\s)${escaped}(\\s|$)`, "i")
+        .test(text);
+    });
+  }
+
+  function getSectionInfo(section) {
+    const originalHeading = getHeadingText(section);
+    const heading = normalizeHeading(originalHeading);
+
+    const info = {
+      originalHeading,
+      heading,
+      kind: "custom",
+      components: [],
+      isTotal: false,
+      isBreakdown: false
+    };
+
+    if (!heading) return info;
+
+    // ------------------------------------------------
+    // NOTE
+    // ------------------------------------------------
+
+    if (
+      /^(note|notes|additional notes|extra notes)$/.test(heading)
+    ) {
+      info.kind = "note";
+      return info;
+    }
+
+    // ------------------------------------------------
+    // JOINER
+    // ------------------------------------------------
+
+    const joinerAliases = [
+      "joiner",
+      "joiners",
+      "name",
+      "names",
+      "person",
+      "people",
+      "account",
+      "accounts",
+      "username",
+      "usernames",
+      "participant",
+      "participants"
+    ];
+
+    if (
+      joinerAliases.some(alias =>
+        new RegExp(`(^|\\s)${alias}(\\s|$)`).test(heading)
+      )
+    ) {
+      info.kind = "joiner";
+      return info;
+    }
+
+    // ------------------------------------------------
+    // CLAIMS
+    // ------------------------------------------------
+
+    const isNumberOfClaims =
+      /\b(no|number|total)\s+of\s+claims\b/.test(heading) ||
+      /\bclaims\s+(count|total|tot)\b/.test(heading) ||
+      /\bno\s+claims\b/.test(heading);
+
+    if (isNumberOfClaims) {
+      info.kind = "claims-count";
+      return info;
+    }
+
+    const claimAliases = [
+      "claim",
+      "claims",
+      "member",
+      "members",
+      "member claim",
+      "member claims",
+      "member list",
+      "claimed items",
+      "item",
+      "items",
+      "item claim",
+      "item claims",
+      "member items",
+      "claim list",
+      "item list",
+      "selected items"
+    ];
+
+    if (
+      claimAliases.some(alias =>
+        heading === alias ||
+        heading.startsWith(alias + " ") ||
+        heading.endsWith(" " + alias)
+      )
+    ) {
+      info.kind = "claims";
+      return info;
+    }
+
+    // ------------------------------------------------
+    // PAYMENT COMPONENTS
+    // ------------------------------------------------
+
+    const componentDefinitions = [
+      {
+        key: "initials",
+        aliases: ["initial", "initials"]
+      },
+      {
+        key: "ems",
+        aliases: ["ems", "ems shipping"]
+      },
+      {
+        key: "cust",
+        aliases: ["cust", "custom", "customs"]
+      },
+      {
+        key: "doms",
+        aliases: [
+          "doms",
+          "domestic",
+          "domestic shipping",
+          "domestic delivery"
+        ]
+      },
+      {
+        key: "fees",
+        aliases: ["fee", "fees", "additional fee", "additional fees"]
+      }
+    ];
+
+    for (const definition of componentDefinitions) {
+      const matches = definition.aliases.some(alias => {
+        return new RegExp(
+          `(^|\\s)${alias.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(\\s|$)`
+        ).test(heading);
+      });
+
+      if (matches) {
+        info.components.push(definition.key);
+      }
+    }
+
+    // ------------------------------------------------
+    // PAID / PAYMENT STATUS
+    // ------------------------------------------------
+
+    if (
+      /^(paid|payment|payments|payment status|paid status|status)$/.test(heading)
+    ) {
+      info.kind = "paid";
+      return info;
+    }
+
+    // A heading with payment components is classified
+    // before checking for unrelated custom headings.
+
+    if (info.components.length) {
+      info.isTotal = hasWord(heading, [
+        "total",
+        "tot",
+        "sum",
+        "overall"
+      ]);
+
+      info.isBreakdown = hasWord(heading, [
+        "breakdown",
+        "details",
+        "detail",
+        "list"
+      ]);
+
+      if (info.components.length === 1) {
+        info.kind = "individual-payment";
+      } else {
+        info.kind = "combined-payment";
+      }
+
+      return info;
+    }
+
+    // ------------------------------------------------
+    // ADDITIONAL CLAIM COUNT VARIATIONS
+    // ------------------------------------------------
+
+    if (
+      heading.includes("claim") &&
+      hasWord(heading, ["total", "tot", "count", "number"])
+    ) {
+      info.kind = "claims-count";
+      return info;
+    }
+
+    return info;
+  }
+
+  // --------------------------------------------------
+  // SECTION ORDERING
+  // --------------------------------------------------
+
+  function getPaymentOrder(component) {
+    const order = {
+      ems: 1,
+      cust: 2,
+      doms: 3,
+      fees: 4,
+      initials: 0
+    };
+
+    return order[component] ?? 99;
+  }
+
+  function getSectionPriority(info) {
+    const fixedOrder = {
+      joiner: 1,
+      claims: 2,
+      initials: 3,
+      "claims-count": 4
+    };
+
+    if (fixedOrder[info.kind] !== undefined) {
+      return fixedOrder[info.kind];
+    }
+
+    if (info.kind === "individual-payment") {
+      return 10;
+    }
+
+    if (info.kind === "combined-payment") {
+      return 20;
+    }
+
+    if (info.kind === "paid") {
+      return 30;
+    }
+
+    if (info.kind === "custom") {
+      return 40;
+    }
+
+    if (info.kind === "note") {
+      return 50;
+    }
+
+    return 40;
+  }
+
+  function getPaymentSortKey(info) {
+    const components = info.components
+      .slice()
+      .sort((a, b) => getPaymentOrder(a) - getPaymentOrder(b));
+
+    return components.map(getPaymentOrder);
+  }
+
+  function comparePaymentSections(a, b) {
+    const aKey = getPaymentSortKey(a.info);
+    const bKey = getPaymentSortKey(b.info);
+
+    const maxLength = Math.max(aKey.length, bKey.length);
+
+    for (let i = 0; i < maxLength; i++) {
+      const aValue = aKey[i] ?? 99;
+      const bValue = bKey[i] ?? 99;
+
+      if (aValue !== bValue) {
+        return aValue - bValue;
+      }
+    }
+
+    // Individual breakdowns before totals.
+    if (a.info.isTotal !== b.info.isTotal) {
+      return a.info.isTotal ? 1 : -1;
+    }
+
+    // Preserve original order when otherwise equal.
+    return a.index - b.index;
   }
 
   function orderSections(blocks) {
@@ -273,7 +612,8 @@
       const isHeading = [
         "heading_1",
         "heading_2",
-        "heading_3"
+        "heading_3",
+        "heading_4"
       ].includes(block.type);
 
       if (isHeading && current.length) {
@@ -284,17 +624,147 @@
       current.push(block);
     });
 
-    if (current.length) sections.push(current);
+    if (current.length) {
+      sections.push(current);
+    }
 
-    return sections
-      .map((section, index) => ({
-        section,
-        index,
-        priority: sectionPriority(section[0])
-      }))
-      .sort((a, b) => a.priority - b.priority || a.index - b.index)
-      .flatMap(item => item.section);
+    const classified = sections.map((section, index) => ({
+      section,
+      index,
+      info: getSectionInfo(section)
+    }));
+
+    // Keep content before the first heading in its original place.
+    const preamble = [];
+    const actualSections = [];
+
+    for (const item of classified) {
+      if (!getHeadingText(item.section)) {
+        preamble.push(item);
+      } else {
+        actualSections.push(item);
+      }
+    }
+
+    const joiners = actualSections.filter(
+      item => item.info.kind === "joiner"
+    );
+
+    const claims = actualSections.filter(
+      item => item.info.kind === "claims"
+    );
+
+    const initials = actualSections.filter(
+      item => item.info.kind === "initials"
+    );
+
+    const claimsCounts = actualSections.filter(
+      item => item.info.kind === "claims-count"
+    );
+
+    const individualPayments = actualSections.filter(
+      item => item.info.kind === "individual-payment"
+    );
+
+    const combinedPayments = actualSections.filter(
+      item => item.info.kind === "combined-payment"
+    );
+
+    const paid = actualSections.filter(
+      item => item.info.kind === "paid"
+    );
+
+    const custom = actualSections.filter(
+      item => item.info.kind === "custom"
+    );
+
+    const notes = actualSections.filter(
+      item => item.info.kind === "note"
+    );
+
+    // EMS, CUST and DOMS always follow this order.
+    // Fees is inserted after the first available one.
+    const mainPayments = individualPayments.filter(item =>
+      item.info.components.some(component =>
+        ["ems", "cust", "doms"].includes(component)
+      )
+    );
+
+    const feeSections = individualPayments.filter(item =>
+      item.info.components.includes("fees")
+    );
+
+    const mainOrder = {
+      ems: 1,
+      cust: 2,
+      doms: 3
+    };
+
+    mainPayments.sort((a, b) => {
+      const aOrder = Math.min(
+        ...a.info.components
+          .filter(component => mainOrder[component])
+          .map(component => mainOrder[component])
+      );
+
+      const bOrder = Math.min(
+        ...b.info.components
+          .filter(component => mainOrder[component])
+          .map(component => mainOrder[component])
+      );
+
+      return aOrder - bOrder || a.index - b.index;
+    });
+
+    const orderedIndividualPayments = [];
+
+    if (mainPayments.length) {
+      // Fees follows the first available EMS/CUST/DOMS
+      // category, but never follows Initials alone.
+      const firstPayment = mainPayments[0];
+
+      orderedIndividualPayments.push(firstPayment);
+
+      orderedIndividualPayments.push(
+        ...feeSections.filter(item => item.index > -1)
+      );
+
+      orderedIndividualPayments.push(
+        ...mainPayments.slice(1)
+      );
+    } else {
+      // If there are no EMS/CUST/DOMS sections,
+      // fees remains a payment section after Initials.
+      orderedIndividualPayments.push(...feeSections);
+    }
+
+    // Combined payment sections follow individual
+    // payment sections. Breakdown sections precede totals.
+    combinedPayments.sort(comparePaymentSections);
+
+    // All unrecognised sections retain their original
+    // relative order and appear after Paid.
+    custom.sort((a, b) => a.index - b.index);
+
+    const ordered = [
+      ...preamble,
+      ...joiners,
+      ...claims,
+      ...initials,
+      ...claimsCounts,
+      ...orderedIndividualPayments,
+      ...combinedPayments,
+      ...paid,
+      ...custom,
+      ...notes
+    ];
+
+    return ordered.flatMap(item => item.section);
   }
+
+  // --------------------------------------------------
+  // LOAD GROUP ORDER
+  // --------------------------------------------------
 
   fetch(DATA_URL)
     .then(response => {
@@ -310,7 +780,9 @@
       let category = "";
 
       for (const block of blocks) {
-        if (block.type !== "child_database" || !block.database) continue;
+        if (block.type !== "child_database" || !block.database) {
+          continue;
+        }
 
         const found = (block.database.entries || [])
           .find(entry => entry.id === entryId);
@@ -332,7 +804,8 @@
 
       document.title = `${title} | Leelee's Archive`;
       titleElement.textContent = title;
-      categoryElement.textContent = CATEGORY_LABELS[category] || category;
+      categoryElement.textContent =
+        CATEGORY_LABELS[category] || category;
 
       const status = propertyText(match.properties?.Status);
       const note = propertyText(match.properties?.Note);
@@ -358,6 +831,7 @@
     })
     .catch(error => {
       console.error(error);
+
       titleElement.textContent = "Group order not found";
       categoryElement.textContent = "";
 
