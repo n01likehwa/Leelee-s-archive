@@ -1,3 +1,4 @@
+
 import os
 import json
 import time
@@ -13,12 +14,10 @@ HEADERS = {
     "Content-Type": "application/json",
 }
 
-# Notion's public API is rate-limited. Space out requests and retry 429s.
 MIN_REQUEST_INTERVAL = 0.4
 MAX_RETRIES = 6
 _last_request_time = 0.0
 
-# Caches prevent repeated requests for the same pages and databases.
 GET_CACHE = {}
 ALL_RESULTS_CACHE = {}
 PAGE_CONTENT_CACHE = {}
@@ -33,6 +32,7 @@ def request_notion(method, endpoint, params=None, body=None):
 
     for attempt in range(MAX_RETRIES + 1):
         elapsed = time.monotonic() - _last_request_time
+
         if elapsed < MIN_REQUEST_INTERVAL:
             time.sleep(MIN_REQUEST_INTERVAL - elapsed)
 
@@ -44,18 +44,17 @@ def request_notion(method, endpoint, params=None, body=None):
             json=body if method == "POST" else None,
             timeout=60,
         )
+
         _last_request_time = time.monotonic()
 
         if response.status_code == 429:
-            retry_after = None
-
             try:
                 error_data = response.json()
-                retry_after = (
-                    error_data.get("additional_data", {}).get("retry_after")
-                )
+                retry_after = error_data.get(
+                    "additional_data", {}
+                ).get("retry_after")
             except ValueError:
-                pass
+                retry_after = None
 
             if retry_after is None:
                 retry_after = response.headers.get("Retry-After", "5")
@@ -67,34 +66,30 @@ def request_notion(method, endpoint, params=None, body=None):
 
             if attempt >= MAX_RETRIES:
                 raise RuntimeError(
-                    "Notion kept rate-limiting the request after "
-                    f"{MAX_RETRIES} retries: {response.text}"
+                    "Notion kept rate-limiting the request: "
+                    + response.text
                 )
 
-            print(
-                f"Notion rate limit reached. Waiting {wait_seconds:g} "
-                f"seconds before retrying ({attempt + 1}/{MAX_RETRIES})..."
-            )
+            print(f"Rate limited. Waiting {wait_seconds:g} seconds...")
             time.sleep(wait_seconds)
             continue
 
         if response.status_code in (500, 502, 503, 504):
             if attempt >= MAX_RETRIES:
                 raise RuntimeError(
-                    f"Notion API error {response.status_code}: {response.text}"
+                    f"Notion API error {response.status_code}: "
+                    f"{response.text}"
                 )
 
             wait_seconds = min(2 ** attempt, 30)
-            print(
-                f"Notion server error {response.status_code}. "
-                f"Retrying in {wait_seconds} seconds..."
-            )
+            print(f"Server error. Retrying in {wait_seconds} seconds...")
             time.sleep(wait_seconds)
             continue
 
         if not response.ok:
             raise RuntimeError(
-                f"Notion API error {response.status_code}: {response.text}"
+                f"Notion API error {response.status_code}: "
+                f"{response.text}"
             )
 
         return response.json()
@@ -123,6 +118,7 @@ def notion_post(endpoint, body=None):
 
 def get_all(endpoint, params=None):
     cache_key = (endpoint, json.dumps(params or {}, sort_keys=True))
+
     if cache_key in ALL_RESULTS_CACHE:
         return ALL_RESULTS_CACHE[cache_key]
 
@@ -135,6 +131,7 @@ def get_all(endpoint, params=None):
         results.extend(data.get("results", []))
 
         cursor = data.get("next_cursor")
+
         if not cursor:
             break
 
@@ -156,6 +153,7 @@ def query_database(database_id):
         results.extend(data.get("results", []))
 
         cursor = data.get("next_cursor")
+
         if not cursor:
             break
 
@@ -172,10 +170,25 @@ def plain_text(rich_text):
     )
 
 
+def serialize_rich_text(rich_text):
+    result = []
+
+    for item in rich_text or []:
+        result.append({
+            "plain_text": item.get("plain_text", ""),
+            "href": item.get("href"),
+            "annotations": item.get("annotations", {}),
+            "type": item.get("type"),
+        })
+
+    return result
+
+
 def get_page_title(page):
     for prop in page.get("properties", {}).values():
         if prop.get("type") == "title":
             return plain_text(prop.get("title", []))
+
     return ""
 
 
@@ -185,6 +198,7 @@ def get_go_page_id(entry):
     for item in go_property.get("title", []):
         if item.get("type") == "mention":
             mention = item.get("mention", {})
+
             if mention.get("type") == "page":
                 return mention.get("page", {}).get("id")
 
@@ -225,11 +239,13 @@ def inspect_database(database_id):
 
             try:
                 go_page = notion_get(f"pages/{go_page_id}")
+
                 title = (
                     get_page_title(go_page)
                     or fallback_title
                     or "Untitled"
                 )
+
                 content = inspect_page(go_page_id)
                 accessible = True
 
@@ -268,6 +284,21 @@ def inspect_database(database_id):
     return result
 
 
+def inspect_file(content):
+    file_data = (
+        content.get("file")
+        or content.get("external")
+        or {}
+    )
+
+    return {
+        "url": file_data.get("url"),
+        "expiry_time": file_data.get("expiry_time"),
+        "name": content.get("name"),
+        "caption": plain_text(content.get("caption", [])),
+    }
+
+
 def inspect_block(block):
     block_type = block.get("type")
     content = block.get(block_type, {})
@@ -278,19 +309,67 @@ def inspect_block(block):
         "has_children": block.get("has_children", False),
     }
 
+    # Rich text and formatting
     if "rich_text" in content:
         result["text"] = plain_text(content["rich_text"])
+        result["rich_text"] = serialize_rich_text(
+            content["rich_text"]
+        )
 
+    # Headings
     if block_type in ("heading_1", "heading_2", "heading_3"):
         result["text"] = plain_text(content.get("rich_text", []))
 
+    # Tables
+    if block_type == "table":
+        result["table_width"] = content.get("table_width", 0)
+        result["has_column_header"] = content.get(
+            "has_column_header", False
+        )
+        result["has_row_header"] = content.get(
+            "has_row_header", False
+        )
+
+    if block_type == "table_row":
+        result["cells"] = [
+            {
+                "text": plain_text(cell),
+                "rich_text": serialize_rich_text(cell),
+            }
+            for cell in content.get("cells", [])
+        ]
+
+    # Images
+    if block_type == "image":
+        result.update(inspect_file(content))
+
+    # Files and media
+    if block_type in ("file", "pdf", "audio", "video"):
+        result.update(inspect_file(content))
+
+    # Links and embeds
+    if block_type in ("bookmark", "embed", "link_preview"):
+        result["url"] = content.get("url")
+
+    # Child pages
     if block_type == "child_page":
         result["title"] = content.get("title", "")
         result["children"] = inspect_page(block["id"])
 
+    # Child databases
     if block_type == "child_database":
         result["database"] = inspect_database(block["id"])
 
+    # Equations
+    if block_type == "equation":
+        result["expression"] = content.get("expression", "")
+
+    # Code blocks
+    if block_type == "code":
+        result["text"] = plain_text(content.get("rich_text", []))
+        result["language"] = content.get("language", "")
+
+    # Recursively inspect nested content
     if block.get("has_children") and block_type not in (
         "child_page",
         "child_database",
