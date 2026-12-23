@@ -230,6 +230,15 @@
         return `<blockquote class="go-content-quote">${fallbackText}${renderBlocks(block.children || [])}</blockquote>`;
       }
 
+            if (type === "toggle") {
+        return `
+          <section class="go-content-toggle">
+            <h3 class="go-content-subheading">${fallbackText}</h3>
+            ${renderBlocks(block.children || [])}
+          </section>
+        `;
+      }
+
       if (type === "callout") {
         return `<div class="go-content-callout">${fallbackText}${renderBlocks(block.children || [])}</div>`;
       }
