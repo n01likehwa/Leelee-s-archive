@@ -62,7 +62,6 @@
       let value = escapeHtml(
         item?.plain_text || item?.text?.content || ""
       );
-
       const annotations = item?.annotations || {};
 
       if (annotations.bold) value = `<strong>${value}</strong>`;
@@ -126,19 +125,137 @@
     return "";
   }
 
+  // DATABASE COLUMN ORDERING
+
+  function getColumnInfo(name) {
+    return classifySection([
+      { type: "heading_1", text: name }
+    ]);
+  }
+
+  function getDatabaseColumnOrder(propertyNames) {
+    const columns = propertyNames.map((name, index) => ({
+      name,
+      index,
+      info: getColumnInfo(name)
+    }));
+
+    const individualShipping = columns.filter(column =>
+      column.info.kind === "individual-payment" &&
+      ["ems", "cust", "doms"].some(component =>
+        column.info.components.includes(component)
+      )
+    );
+
+    const shippingOrder = {
+      ems: 0,
+      cust: 1,
+      doms: 2
+    };
+
+    const firstShippingRank = individualShipping.length
+      ? Math.min(...individualShipping.map(column => {
+          const component = column.info.components.find(item =>
+            Object.prototype.hasOwnProperty.call(shippingOrder, item)
+          );
+          return shippingOrder[component];
+        }))
+      : 0;
+
+    function getRank(column) {
+      const info = column.info;
+
+      if (info.kind === "joiner") return 0;
+      if (info.kind === "claims") return 1;
+
+      if (
+        info.kind === "individual-payment" &&
+        info.components.includes("initials")
+      ) {
+        return 2;
+      }
+
+      if (info.kind === "claims-count") return 3;
+
+      if (info.kind === "individual-payment") {
+        const shippingComponent = info.components.find(component =>
+          Object.prototype.hasOwnProperty.call(shippingOrder, component)
+        );
+
+        if (shippingComponent) {
+          return 4 + shippingOrder[shippingComponent];
+        }
+
+        if (info.components.includes("fees")) {
+          return 4 + firstShippingRank + 0.5;
+        }
+
+        return 7;
+      }
+
+      if (info.kind === "combined-payment") return 8;
+      if (info.kind === "paid") return 9;
+      if (info.kind === "custom") return 10;
+      if (info.kind === "note") return 11;
+
+      return 10;
+    }
+
+    function getCombinedKey(column) {
+      const order = {
+        initials: 0,
+        ems: 1,
+        cust: 2,
+        doms: 3,
+        fees: 4
+      };
+
+      return column.info.components
+        .map(component => order[component] ?? 99)
+        .sort((a, b) => a - b);
+    }
+
+    return columns.sort((a, b) => {
+      const rankDifference = getRank(a) - getRank(b);
+
+      if (rankDifference) return rankDifference;
+
+      if (
+        a.info.kind === "combined-payment" &&
+        b.info.kind === "combined-payment"
+      ) {
+        const aKey = getCombinedKey(a);
+        const bKey = getCombinedKey(b);
+
+        for (let i = 0; i < Math.max(aKey.length, bKey.length); i++) {
+          const difference = (aKey[i] ?? 99) - (bKey[i] ?? 99);
+          if (difference) return difference;
+        }
+
+        if (a.info.isTotal !== b.info.isTotal) {
+          return a.info.isTotal ? 1 : -1;
+        }
+      }
+
+      return a.index - b.index;
+    }).map(column => column.name);
+  }
+
   // DATABASES AND TABLES
 
   function renderDatabase(database) {
     const entries = database?.entries || [];
-    const propertyNames = Object.keys(database?.properties || {});
+    const originalNames = Object.keys(database?.properties || {});
 
-    if (!propertyNames.length) {
+    if (!originalNames.length) {
       return '<p class="go-detail-muted">No database columns found.</p>';
     }
 
     if (!entries.length) {
       return '<p class="go-detail-muted">No entries.</p>';
     }
+
+    const propertyNames = getDatabaseColumnOrder(originalNames);
 
     const headers = propertyNames
       .map(name => `<th>${escapeHtml(name)}</th>`)
@@ -399,8 +516,6 @@
 
     if (!label) return info;
 
-    // Claims count must be checked before generic Claims.
-
     if (
       /\b(no|number)\s+of\s+claims\b/.test(label) ||
       /\bclaims\s+(count|total|tot)\b/.test(label) ||
@@ -411,8 +526,6 @@
       return info;
     }
 
-    // Notes always go last.
-
     if (
       /^(note|notes|additional notes|extra notes)$/.test(label) ||
       /^notes?\s+and\s+/.test(label)
@@ -420,9 +533,6 @@
       info.kind = "note";
       return info;
     }
-
-    // Identify payment components BEFORE identifying Paid.
-    // This prevents "EMS payment" from being mistaken for Paid.
 
     const definitions = [
       { key: "initials", aliases: ["initial", "initials"] },
@@ -453,9 +563,6 @@
       return info;
     }
 
-    // Paid aliases. Only headings without payment components
-    // are classified here.
-
     if (
       hasWord(label, ["paid"]) ||
       /^(payment|payments|payment status|paid status|status|payment information|payment info)$/.test(label)
@@ -463,8 +570,6 @@
       info.kind = "paid";
       return info;
     }
-
-    // Claims and member/item sections.
 
     if (hasWord(label, [
       "claim",
@@ -479,8 +584,6 @@
       info.kind = "claims";
       return info;
     }
-
-    // Joiner sections.
 
     if (hasWord(label, [
       "joiner",
@@ -550,7 +653,6 @@
 
     const classified = sections.map((section, index) => {
       const info = classifySection(section);
-
       info.index = index;
 
       return {
@@ -574,16 +676,14 @@
     const take = kind =>
       labelled.filter(item => item.info.kind === kind);
 
-    // Fixed opening order.
-
     const joiners = take("joiner");
     const claims = take("claims");
+
     const initials = take("individual-payment").filter(item =>
       item.info.components.includes("initials")
     );
-    const claimsCounts = take("claims-count");
 
-    // Individual shipping payment sections.
+    const claimsCounts = take("claims-count");
 
     const individualPayments = take("individual-payment").filter(item =>
       !item.info.components.includes("initials")
@@ -625,9 +725,6 @@
       )
     );
 
-    // Fees follow the first available shipping payment.
-    // Initials do not count as a shipping payment.
-
     const orderedIndividualPayments = [];
 
     if (shippingPayments.length) {
@@ -639,9 +736,6 @@
     }
 
     orderedIndividualPayments.push(...otherIndividualPayments);
-
-    // Combined payment sections remain intact.
-    // They follow the individual payment breakdowns.
 
     const combinedOrder = {
       initials: 0,
@@ -672,8 +766,6 @@
         if (difference) return difference;
       }
 
-      // Totals follow their corresponding breakdowns.
-
       if (a.info.isTotal !== b.info.isTotal) {
         return a.info.isTotal ? 1 : -1;
       }
@@ -701,8 +793,6 @@
       ...custom,
       ...notes
     ];
-
-    // Move complete sections, never individual table rows or cells.
 
     return ordered.flatMap(item => item.section);
   }
@@ -788,7 +878,6 @@
           : "Untitled GO";
 
       document.title = `${title} | Leelee's Archive`;
-
       titleElement.textContent = title;
 
       categoryElement.textContent =
