@@ -1,3 +1,4 @@
+
 (() => {
   "use strict";
 
@@ -30,8 +31,10 @@
 
   function safeUrl(value) {
     if (!value) return "";
+
     try {
       const url = new URL(value, window.location.href);
+
       return ["https:", "http:", "mailto:"].includes(url.protocol)
         ? url.href
         : "";
@@ -48,7 +51,9 @@
 
   function blockPlainText(block) {
     if (!block) return "";
+
     if (block.text) return String(block.text);
+
     return richTextPlain(block.rich_text || []);
   }
 
@@ -59,6 +64,7 @@
       );
 
       const annotations = item?.annotations || {};
+
       if (annotations.bold) value = `<strong>${value}</strong>`;
       if (annotations.italic) value = `<em>${value}</em>`;
       if (annotations.strikethrough) value = `<s>${value}</s>`;
@@ -66,9 +72,11 @@
       if (annotations.code) value = `<code>${value}</code>`;
 
       const url = safeUrl(item?.href || item?.text?.link?.url);
+
       if (url) {
         value = `<a class="go-detail-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${value}</a>`;
       }
+
       return value;
     }).join("");
   }
@@ -82,27 +90,39 @@
     if (type === "title" || type === "rich_text") {
       return renderRichText(value || []);
     }
+
     if (type === "select" || type === "status") {
       return escapeHtml(value?.name || "");
     }
+
     if (type === "multi_select") {
-      return (value || []).map(item => escapeHtml(item.name)).join(", ");
+      return (value || [])
+        .map(item => escapeHtml(item.name))
+        .join(", ");
     }
+
     if (type === "number") {
       return value == null ? "" : escapeHtml(value);
     }
+
     if (type === "checkbox") {
       return value ? "Yes" : "No";
     }
+
     if (type === "date") {
       return escapeHtml(value?.start || "");
     }
+
     if (type === "url" || type === "email" || type === "phone_number") {
-      const url = safeUrl(type === "email" ? `mailto:${value}` : value);
+      const url = safeUrl(
+        type === "email" ? `mailto:${value}` : value
+      );
+
       return url
         ? `<a class="go-detail-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(value)}</a>`
         : escapeHtml(value || "");
     }
+
     return "";
   }
 
@@ -115,6 +135,7 @@
     if (!propertyNames.length) {
       return '<p class="go-detail-muted">No database columns found.</p>';
     }
+
     if (!entries.length) {
       return '<p class="go-detail-muted">No entries.</p>';
     }
@@ -125,12 +146,15 @@
 
     const rows = entries.map(entry => {
       const cells = propertyNames.map(name => {
-        const value = propertyText(entry.properties?.[name]) ||
+        const value =
+          propertyText(entry.properties?.[name]) ||
           (name === "GO" || name === "Joiner"
             ? escapeHtml(entry.title || "")
             : "");
+
         return `<td>${value}</td>`;
       }).join("");
+
       return `<tr>${cells}</tr>`;
     }).join("");
 
@@ -146,6 +170,7 @@
 
   function renderTable(block) {
     const rows = block.children || [];
+
     if (!rows.length) return "";
 
     const renderedRows = rows.map(row => {
@@ -153,14 +178,18 @@
         const content = Array.isArray(cell)
           ? renderRichText(cell)
           : escapeHtml(cell || "");
+
         return `<td>${content}</td>`;
       }).join("");
+
       return `<tr>${cells}</tr>`;
     }).join("");
 
     return `
       <div class="go-table-wrap" tabindex="0" role="region" aria-label="Scrollable table">
-        <table class="go-joiner-table"><tbody>${renderedRows}</tbody></table>
+        <table class="go-joiner-table">
+          <tbody>${renderedRows}</tbody>
+        </table>
       </div>
     `;
   }
@@ -169,6 +198,7 @@
 
   function renderImage(block) {
     const url = safeUrl(block.url);
+
     if (!url) return "";
 
     const caption = block.caption
@@ -177,10 +207,12 @@
 
     return `
       <figure>
-        <img class="go-detail-image"
+        <img
+          class="go-detail-image"
           src="${escapeHtml(url)}"
           alt="${escapeHtml(block.caption || "Notion attachment")}"
-          loading="lazy">
+          loading="lazy"
+        >
         ${caption}
       </figure>
     `;
@@ -203,9 +235,11 @@
       if (type === "heading_1") {
         return `<h2 class="go-content-heading">${body}</h2>`;
       }
+
       if (type === "heading_2") {
         return `<h3 class="go-content-subheading">${body}</h3>`;
       }
+
       if (type === "heading_3" || type === "heading_4") {
         return `<h4 class="go-content-small-heading">${body}</h4>`;
       }
@@ -236,6 +270,7 @@
       if (type === "bulleted_list_item") {
         return `<p class="go-content-list-item">• ${body}</p>`;
       }
+
       if (type === "numbered_list_item") {
         return `<p class="go-content-list-item">${body}</p>`;
       }
@@ -245,7 +280,12 @@
       }
 
       if (type === "child_page") {
-        return `<section class="go-nested-page"><h3>${escapeHtml(block.title || "Page")}</h3>${renderBlocks(children)}</section>`;
+        return `
+          <section class="go-nested-page">
+            <h3>${escapeHtml(block.title || "Page")}</h3>
+            ${renderBlocks(children)}
+          </section>
+        `;
       }
 
       if (type === "table") {
@@ -258,6 +298,7 @@
 
       if (["bookmark", "embed", "link_preview"].includes(type)) {
         const url = safeUrl(block.url);
+
         return url
           ? `<p class="go-content-paragraph"><a class="go-detail-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(block.title || url)}</a></p>`
           : "";
@@ -271,25 +312,29 @@
         return renderBlocks(children);
       }
 
-      return body ? `<p class="go-content-paragraph">${body}</p>` : "";
+      return body
+        ? `<p class="go-content-paragraph">${body}</p>`
+        : "";
     }).join("");
   }
 
   // SECTION CLASSIFICATION
 
   const HEADING_TYPES = new Set([
-    "heading_1", "heading_2", "heading_3", "heading_4"
+    "heading_1",
+    "heading_2",
+    "heading_3",
+    "heading_4"
   ]);
 
   function normalizeHeading(value) {
     return String(value || "")
       .toLowerCase()
       .replace(/€/g, " euro ")
-      .replace(/\b(eur|euro)\b/g, " euro ")
       .replace(/&/g, " and ")
       .replace(/[+\/\\]/g, " and ")
       .replace(/[()[\]{}.,:;_–—-]/g, " ")
-      .replace(/[?]/g, " ")
+      .replace(/[?!]/g, " ")
       .replace(/\s+/g, " ")
       .trim();
   }
@@ -297,7 +342,11 @@
   function hasWord(text, words) {
     return words.some(word => {
       const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      return new RegExp(`(^|\\s)${escaped}(\\s|$)`, "i").test(text);
+
+      return new RegExp(
+        `(^|\\s)${escaped}(\\s|$)`,
+        "i"
+      ).test(text);
     });
   }
 
@@ -310,15 +359,21 @@
 
     if (!firstMeaningful) return "";
 
-    if (HEADING_TYPES.has(firstMeaningful.type) ||
-        firstMeaningful.type === "toggle") {
+    if (
+      HEADING_TYPES.has(firstMeaningful.type) ||
+      firstMeaningful.type === "toggle"
+    ) {
       return blockPlainText(firstMeaningful);
     }
 
     if (firstMeaningful.type === "child_database") {
-      const names = Object.keys(firstMeaningful.database?.properties || {});
+      const names = Object.keys(
+        firstMeaningful.database?.properties || {}
+      );
 
-      if (names.some(name => normalizeHeading(name) === "joiner")) {
+      if (names.some(name =>
+        normalizeHeading(name) === "joiner"
+      )) {
         return "Joiner";
       }
 
@@ -333,6 +388,7 @@
 
   function classifySection(section) {
     const label = normalizeHeading(getSectionLabel(section));
+
     const info = {
       label,
       kind: "custom",
@@ -343,45 +399,41 @@
 
     if (!label) return info;
 
+    // No. of claims must be identified before Claims.
     if (
-      /\b(no|number|total)\s+of\s+claims\b/.test(label) ||
+      /\b(no|number)\s+of\s+claims\b/.test(label) ||
       /\bclaims\s+(count|total|tot)\b/.test(label) ||
-      /\bno\s+claims\b/.test(label) ||
-      (label.includes("claim") && hasWord(label, ["count", "number"]))
+      /\bclaims\s+number\b/.test(label) ||
+      /\bclaim\s+count\b/.test(label)
     ) {
       info.kind = "claims-count";
       return info;
     }
 
-    if (hasWord(label, [
-      "claim", "claims", "member", "members", "item", "items",
-      "claimed", "selected"
-    ]) || /^(claim|claims|member list|member items|claim list|item list)$/.test(label)) {
-      info.kind = "claims";
-      return info;
-    }
-
-    if (hasWord(label, [
-      "joiner", "joiners", "name", "names", "person", "people",
-      "account", "accounts", "username", "usernames",
-      "participant", "participants"
-    ])) {
-      info.kind = "joiner";
-      return info;
-    }
-
-    if (/^(note|notes|additional notes|extra notes)$/.test(label)) {
+    // Note is always last.
+    if (
+      /^(note|notes|additional notes|extra notes)$/.test(label) ||
+      /^notes?\s+and\s+/.test(label)
+    ) {
       info.kind = "note";
       return info;
     }
 
-    if (/^(paid|payment|payments|payment status|paid status|status|paid question)$/.test(label)) {
+    // Paid/status aliases.
+    if (
+      hasWord(label, ["paid", "payment", "payments"]) ||
+      /^(status|payment status|paid status)$/.test(label)
+    ) {
       info.kind = "paid";
       return info;
     }
 
+    // Initials must be recognised before generic payment matching.
+    if (hasWord(label, ["initial", "initials"])) {
+      info.components.push("initials");
+    }
+
     const definitions = [
-      { key: "initials", aliases: ["initial", "initials"] },
       { key: "ems", aliases: ["ems"] },
       { key: "cust", aliases: ["cust", "custom", "customs"] },
       { key: "doms", aliases: ["doms", "domestic"] },
@@ -395,10 +447,51 @@
     }
 
     if (info.components.length) {
-      info.isTotal = hasWord(label, ["total", "tot", "sum", "overall"]);
+      info.isTotal = hasWord(label, [
+        "total",
+        "tot",
+        "sum",
+        "overall"
+      ]);
+
       info.kind = info.components.length === 1
         ? "individual-payment"
         : "combined-payment";
+
+      return info;
+    }
+
+    // Claims/member/item headings.
+    if (hasWord(label, [
+      "claim",
+      "claims",
+      "member",
+      "members",
+      "item",
+      "items",
+      "claimed",
+      "selected"
+    ])) {
+      info.kind = "claims";
+      return info;
+    }
+
+    // Joiner headings.
+    if (hasWord(label, [
+      "joiner",
+      "joiners",
+      "name",
+      "names",
+      "person",
+      "people",
+      "account",
+      "accounts",
+      "username",
+      "usernames",
+      "participant",
+      "participants"
+    ])) {
+      info.kind = "joiner";
       return info;
     }
 
@@ -408,78 +501,111 @@
   // SECTION GROUPING AND ORDERING
 
   function isEmptySeparator(block) {
-    return block.type === "divider" ||
-      (block.type === "paragraph" && !blockPlainText(block).trim());
+    return (
+      block.type === "divider" ||
+      (
+        block.type === "paragraph" &&
+        !blockPlainText(block).trim()
+      )
+    );
   }
 
   function orderSections(blocks = []) {
-    if (!Array.isArray(blocks) || !blocks.length) return blocks;
+    if (!Array.isArray(blocks) || !blocks.length) {
+      return blocks;
+    }
 
     const sections = [];
     let current = [];
 
     blocks.forEach(block => {
       const startsHeading = HEADING_TYPES.has(block.type);
-      const startsStandalone = (
-        block.type === "toggle" || block.type === "child_database"
-      ) && current.length > 0 &&
-        current.every(isEmptySeparator);
 
-      if ((startsHeading || startsStandalone) && current.length) {
+      const startsStandalone = (
+        block.type === "toggle" ||
+        block.type === "child_database"
+      ) &&
+      current.length > 0 &&
+      current.every(isEmptySeparator);
+
+      if (
+        (startsHeading || startsStandalone) &&
+        current.length
+      ) {
         sections.push(current);
         current = [];
       }
+
       current.push(block);
     });
 
-    if (current.length) sections.push(current);
+    if (current.length) {
+      sections.push(current);
+    }
 
     const classified = sections.map((section, index) => {
       const info = classifySection(section);
+
       info.index = index;
-      return { section, info, index };
+
+      return {
+        section,
+        info,
+        index
+      };
     });
 
     const preamble = [];
     const labelled = [];
 
     for (const item of classified) {
-      if (!getSectionLabel(item.section)) preamble.push(item);
-      else labelled.push(item);
+      if (!getSectionLabel(item.section)) {
+        preamble.push(item);
+      } else {
+        labelled.push(item);
+      }
     }
 
-    const take = kind => labelled.filter(item => item.info.kind === kind);
+    const take = kind =>
+      labelled.filter(item => item.info.kind === kind);
 
     const joiners = take("joiner");
     const claims = take("claims");
-
     const initials = take("individual-payment").filter(item =>
       item.info.components.includes("initials")
     );
-
     const claimsCounts = take("claims-count");
 
     const individualPayments = take("individual-payment").filter(item =>
       !item.info.components.includes("initials")
     );
 
-    const mainOrder = { ems: 1, cust: 2, doms: 3 };
+    // Individual shipping payments: EMS → CUST → DOMS.
+    const shippingOrder = {
+      ems: 1,
+      cust: 2,
+      doms: 3
+    };
 
-    const mainPayments = individualPayments
-      .filter(item => item.info.components.some(component =>
-        Object.prototype.hasOwnProperty.call(mainOrder, component)
-      ))
-      .sort((a, b) => {
-        const aOrder = Math.min(...a.info.components
-          .filter(component => Object.prototype.hasOwnProperty.call(mainOrder, component))
-          .map(component => mainOrder[component]));
+    const getShippingRank = item => {
+      const ranks = item.info.components
+        .filter(component =>
+          Object.prototype.hasOwnProperty.call(
+            shippingOrder,
+            component
+          )
+        )
+        .map(component => shippingOrder[component]);
 
-        const bOrder = Math.min(...b.info.components
-          .filter(component => Object.prototype.hasOwnProperty.call(mainOrder, component))
-          .map(component => mainOrder[component]));
+      return ranks.length ? Math.min(...ranks) : 99;
+    };
 
-        return aOrder - bOrder || a.index - b.index;
-      });
+    const shippingPayments = individualPayments
+      .filter(item => getShippingRank(item) !== 99)
+      .sort((a, b) =>
+        getShippingRank(a) - getShippingRank(b) ||
+        a.index - b.index
+      );
 
     const feeSections = individualPayments.filter(item =>
       item.info.components.includes("fees")
@@ -491,35 +617,54 @@
       )
     );
 
+    // Fees follows the first available shipping payment.
     const orderedIndividualPayments = [];
 
-    if (mainPayments.length) {
-      orderedIndividualPayments.push(mainPayments[0]);
+    if (shippingPayments.length) {
+      orderedIndividualPayments.push(shippingPayments[0]);
       orderedIndividualPayments.push(...feeSections);
-      orderedIndividualPayments.push(...mainPayments.slice(1));
+      orderedIndividualPayments.push(...shippingPayments.slice(1));
     } else {
       orderedIndividualPayments.push(...feeSections);
     }
 
-    orderedIndividualPayments.push(...otherIndividualPayments);
+    orderedIndividualPayments.push(
+      ...otherIndividualPayments
+    );
+
+    // Combined sections stay intact.
+    // They follow the individual payment sections they relate to.
+    const combinedOrder = {
+      initials: 0,
+      ems: 1,
+      cust: 2,
+      doms: 3,
+      fees: 4
+    };
+
+    function getCombinedRanks(item) {
+      return item.info.components
+        .map(component => combinedOrder[component] ?? 99)
+        .sort((a, b) => a - b);
+    }
 
     const combinedPayments = take("combined-payment").sort((a, b) => {
-      const order = {
-        initials: 0,
-        ems: 1,
-        cust: 2,
-        doms: 3,
-        fees: 4
-      };
+      const aRanks = getCombinedRanks(a);
+      const bRanks = getCombinedRanks(b);
 
-      const aParts = a.info.components.slice().sort((x, y) => order[x] - order[y]);
-      const bParts = b.info.components.slice().sort((x, y) => order[x] - order[y]);
+      // Compare component combinations in their defined order.
+      for (
+        let i = 0;
+        i < Math.max(aRanks.length, bRanks.length);
+        i++
+      ) {
+        const difference =
+          (aRanks[i] ?? 99) - (bRanks[i] ?? 99);
 
-      for (let i = 0; i < Math.max(aParts.length, bParts.length); i++) {
-        const difference = (order[aParts[i]] ?? 99) - (order[bParts[i]] ?? 99);
         if (difference) return difference;
       }
 
+      // Totals follow their corresponding breakdowns.
       if (a.info.isTotal !== b.info.isTotal) {
         return a.info.isTotal ? 1 : -1;
       }
@@ -528,7 +673,11 @@
     });
 
     const paid = take("paid");
-    const custom = take("custom").sort((a, b) => a.index - b.index);
+
+    const custom = take("custom").sort(
+      (a, b) => a.index - b.index
+    );
+
     const notes = take("note");
 
     const ordered = [
@@ -544,6 +693,7 @@
       ...notes
     ];
 
+    // Move complete sections without changing their internal content.
     return ordered.flatMap(item => item.section);
   }
 
@@ -567,7 +717,9 @@
   }
 
   if (!titleElement || !categoryElement || !contentElement) {
-    console.error("GO page is missing one or more required HTML elements.");
+    console.error(
+      "GO page is missing one or more required HTML elements."
+    );
     return;
   }
 
@@ -579,21 +731,30 @@
   fetch(DATA_URL)
     .then(response => {
       if (!response.ok) {
-        throw new Error(`Could not load Notion data (${response.status}).`);
+        throw new Error(
+          `Could not load Notion data (${response.status}).`
+        );
       }
 
       return response.json();
     })
     .then(data => {
       const blocks = data.blocks || [];
+
       let match = null;
       let category = "";
 
       for (const block of blocks) {
-        if (block.type !== "child_database" || !block.database) continue;
+        if (
+          block.type !== "child_database" ||
+          !block.database
+        ) {
+          continue;
+        }
 
         const found = (block.database.entries || []).find(entry =>
-          String(entry.id).toLowerCase() === String(entryId).toLowerCase()
+          String(entry.id).toLowerCase() ===
+          String(entryId).toLowerCase()
         );
 
         if (found) {
@@ -604,17 +765,24 @@
       }
 
       if (!match) {
-        throw new Error(`No GO entry matched ID: ${entryId}`);
+        throw new Error(
+          `No GO entry matched ID: ${entryId}`
+        );
       }
 
-      const title = match.title && match.title.trim() &&
+      const title =
+        match.title &&
+        match.title.trim() &&
         match.title.trim() !== "Untitled"
-        ? match.title.trim()
-        : "Untitled GO";
+          ? match.title.trim()
+          : "Untitled GO";
 
       document.title = `${title} | Leelee's Archive`;
+
       titleElement.textContent = title;
-      categoryElement.textContent = CATEGORY_LABELS[category] || category;
+
+      categoryElement.textContent =
+        CATEGORY_LABELS[category] || category;
 
       const status = propertyText(match.properties?.Status);
       const note = propertyText(match.properties?.Note);
@@ -622,21 +790,35 @@
       let html = "";
 
       if (status) {
-        html += `<p class="go-detail-status"><strong>Status:</strong> ${status}</p>`;
+        html += `
+          <p class="go-detail-status">
+            <strong>Status:</strong> ${status}
+          </p>
+        `;
       }
 
       if (note) {
-        html += `<p class="go-detail-note">${note}</p>`;
+        html += `
+          <p class="go-detail-note">${note}</p>
+        `;
       }
 
       if (!match.accessible) {
-        html += '<p class="go-detail-muted">The detailed Notion page is not currently shared with the website integration.</p>';
+        html += `
+          <p class="go-detail-muted">
+            The detailed Notion page is not currently shared
+            with the website integration.
+          </p>
+        `;
       } else {
-        html += renderBlocks(orderSections(match.content || []));
+        html += renderBlocks(
+          orderSections(match.content || [])
+        );
       }
 
       contentElement.innerHTML = html ||
         '<p class="go-detail-muted">No additional details have been added yet.</p>';
     })
     .catch(showLoadError);
+
 })();
