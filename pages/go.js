@@ -399,7 +399,8 @@
 
     if (!label) return info;
 
-    // No. of claims must be identified before Claims.
+    // Claims count must be checked before generic Claims.
+
     if (
       /\b(no|number)\s+of\s+claims\b/.test(label) ||
       /\bclaims\s+(count|total|tot)\b/.test(label) ||
@@ -410,7 +411,8 @@
       return info;
     }
 
-    // Note is always last.
+    // Notes always go last.
+
     if (
       /^(note|notes|additional notes|extra notes)$/.test(label) ||
       /^notes?\s+and\s+/.test(label)
@@ -419,21 +421,11 @@
       return info;
     }
 
-    // Paid/status aliases.
-    if (
-      hasWord(label, ["paid", "payment", "payments"]) ||
-      /^(status|payment status|paid status)$/.test(label)
-    ) {
-      info.kind = "paid";
-      return info;
-    }
-
-    // Initials must be recognised before generic payment matching.
-    if (hasWord(label, ["initial", "initials"])) {
-      info.components.push("initials");
-    }
+    // Identify payment components BEFORE identifying Paid.
+    // This prevents "EMS payment" from being mistaken for Paid.
 
     const definitions = [
+      { key: "initials", aliases: ["initial", "initials"] },
       { key: "ems", aliases: ["ems"] },
       { key: "cust", aliases: ["cust", "custom", "customs"] },
       { key: "doms", aliases: ["doms", "domestic"] },
@@ -461,7 +453,19 @@
       return info;
     }
 
-    // Claims/member/item headings.
+    // Paid aliases. Only headings without payment components
+    // are classified here.
+
+    if (
+      hasWord(label, ["paid"]) ||
+      /^(payment|payments|payment status|paid status|status|payment information|payment info)$/.test(label)
+    ) {
+      info.kind = "paid";
+      return info;
+    }
+
+    // Claims and member/item sections.
+
     if (hasWord(label, [
       "claim",
       "claims",
@@ -476,7 +480,8 @@
       return info;
     }
 
-    // Joiner headings.
+    // Joiner sections.
+
     if (hasWord(label, [
       "joiner",
       "joiners",
@@ -569,6 +574,8 @@
     const take = kind =>
       labelled.filter(item => item.info.kind === kind);
 
+    // Fixed opening order.
+
     const joiners = take("joiner");
     const claims = take("claims");
     const initials = take("individual-payment").filter(item =>
@@ -576,18 +583,19 @@
     );
     const claimsCounts = take("claims-count");
 
+    // Individual shipping payment sections.
+
     const individualPayments = take("individual-payment").filter(item =>
       !item.info.components.includes("initials")
     );
 
-    // Individual shipping payments: EMS → CUST → DOMS.
     const shippingOrder = {
       ems: 1,
       cust: 2,
       doms: 3
     };
 
-    const getShippingRank = item => {
+    function getShippingRank(item) {
       const ranks = item.info.components
         .filter(component =>
           Object.prototype.hasOwnProperty.call(
@@ -598,7 +606,7 @@
         .map(component => shippingOrder[component]);
 
       return ranks.length ? Math.min(...ranks) : 99;
-    };
+    }
 
     const shippingPayments = individualPayments
       .filter(item => getShippingRank(item) !== 99)
@@ -617,7 +625,9 @@
       )
     );
 
-    // Fees follows the first available shipping payment.
+    // Fees follow the first available shipping payment.
+    // Initials do not count as a shipping payment.
+
     const orderedIndividualPayments = [];
 
     if (shippingPayments.length) {
@@ -628,12 +638,11 @@
       orderedIndividualPayments.push(...feeSections);
     }
 
-    orderedIndividualPayments.push(
-      ...otherIndividualPayments
-    );
+    orderedIndividualPayments.push(...otherIndividualPayments);
 
-    // Combined sections stay intact.
-    // They follow the individual payment sections they relate to.
+    // Combined payment sections remain intact.
+    // They follow the individual payment breakdowns.
+
     const combinedOrder = {
       initials: 0,
       ems: 1,
@@ -652,7 +661,6 @@
       const aRanks = getCombinedRanks(a);
       const bRanks = getCombinedRanks(b);
 
-      // Compare component combinations in their defined order.
       for (
         let i = 0;
         i < Math.max(aRanks.length, bRanks.length);
@@ -665,6 +673,7 @@
       }
 
       // Totals follow their corresponding breakdowns.
+
       if (a.info.isTotal !== b.info.isTotal) {
         return a.info.isTotal ? 1 : -1;
       }
@@ -693,7 +702,8 @@
       ...notes
     ];
 
-    // Move complete sections without changing their internal content.
+    // Move complete sections, never individual table rows or cells.
+
     return ordered.flatMap(item => item.section);
   }
 
