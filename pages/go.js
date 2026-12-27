@@ -257,11 +257,67 @@
 
     const propertyNames = getDatabaseColumnOrder(originalNames);
 
+    // Find the joiner column.
+    const joinerColumn = originalNames.find(name =>
+      getColumnInfo(name).kind === "joiner"
+    );
+
+    // Get plain text for sorting.
+    function getJoinerName(entry) {
+      const property = joinerColumn
+        ? entry.properties?.[joinerColumn]
+        : null;
+
+      if (property) {
+        const type = property.type;
+        const value = property[type];
+
+        if (type === "title" || type === "rich_text") {
+          return richTextPlain(value || []).trim();
+        }
+
+        if (type === "select" || type === "status") {
+          return String(value?.name || "").trim();
+        }
+
+        if (type === "multi_select") {
+          return (value || [])
+            .map(item => item.name || "")
+            .join(", ")
+            .trim();
+        }
+
+        if (type === "number") {
+          return String(value ?? "").trim();
+        }
+      }
+
+      return String(entry.title || "").trim();
+    }
+
+    // Sort complete entries so every row stays together.
+    const sortedEntries = [...entries].sort((a, b) => {
+      const nameA = getJoinerName(a);
+      const nameB = getJoinerName(b);
+
+      const aIsGom = /^gom$/i.test(nameA);
+      const bIsGom = /^gom$/i.test(nameB);
+
+      if (aIsGom !== bIsGom) {
+        return aIsGom ? -1 : 1;
+      }
+
+      return nameA.localeCompare(nameB, undefined, {
+        sensitivity: "base",
+        numeric: true
+      });
+    });
+
     const headers = propertyNames
       .map(name => `<th>${escapeHtml(name)}</th>`)
       .join("");
 
-    const rows = entries.map(entry => {
+    const rows = sortedEntries.map(entry => {
       const cells = propertyNames.map(name => {
         const value =
           propertyText(entry.properties?.[name]) ||
